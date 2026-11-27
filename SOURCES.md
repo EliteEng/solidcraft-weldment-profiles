@@ -29,6 +29,11 @@ Every profile's dimensions come from a source listed here, and every published f
 - `75x75x5EA`: the table gives a 5.0 mm toe radius on a 4.6 mm leg (a full round toe). SolidCraft
   takes a toe radius of at most the thickness, so it is 4.6 mm here; the area comes out 0.2 %
   above the table's (673.5 for 672 mm²), so this one is checked by mass only.
+- `75x75x5EA` is also 0.76 % above its published Ix (0.5673 for 0.563 × 10⁶ mm⁴), from the same
+  larger toe.
+- `75x50x6UA`: its area, centroid and mass match the table, but its Ix is 0.12 % above the published
+  0.468 × 10⁶ mm⁴ (0.4686), just past the rounding: most likely how the mill idealised the root and
+  toe in its own calculation. The dimensions are the table's.
 - `10SQ`: the table lists 0.790 kg/m, but a 10 mm square bar is 100 mm², 0.785 kg/m at 7850 kg/m³.
   Its mass is not checked.
 - `300PFC` and `380PFC` were first entered from a supplier's size list with a 15 mm root radius;

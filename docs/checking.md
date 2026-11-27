@@ -68,15 +68,32 @@ must say why.
 
 Never change a published figure to make a check pass.
 
-## Checking in SolidCraft
+## Confirming in SolidCraft
 
-The checker copies SolidCraft's rules, but the real test is SolidCraft opening the files:
+The checker copies SolidCraft's rules; confirming means SolidCraft itself reading the folder and
+building every profile.
 
-1. In a SolidCraft build with profile folders, add this repository's `profiles` folder
-   (**Preferences > Tools > Frames > Profile folders > Add Folder…**). The folder's line shows how
-   many profiles it read: it should be the README's total. A file SolidCraft can't read is left out
-   of that count.
-2. Draw a line, add a Frame Member and pick a few sections from different categories. Inspect each
-   member's mass (its body's properties) against the README's kg/m for one metre of it.
-3. For a fabricator's check, compare a member's section with the supplier's drawing: depth, flange,
-   thicknesses, radii.
+1. In a SolidCraft checkout that has profile folders, paste `tools/solidcraft/confirm_library.rs`
+   at the end of `crates/ui-egui/src/frame_personal.rs`, and run it:
+
+   ```bash
+   PROFILE_LIBRARY=/path/to/this/repo/profiles PROFILE_REPORT=/tmp/solidcraft-report.csv \
+     SOLIDCRAFT_GPU=software cargo test --profile ci -p solidcraft-ui-egui --lib zz_confirm_weldment_profile_library -- --nocapture
+   ```
+
+   It reads the folder with SolidCraft's own `scan_folders` (what Preferences does), then for every
+   profile asks `frame.profile.properties` for its area, mass and second moments, and builds a 1 m
+   Frame Member from it and measures the solid. Remove the pasted test afterwards.
+2. Compare: `python3 tools/compare_solidcraft.py /tmp/solidcraft-report.csv`. It must say every
+   profile was read, built and agrees with the checker, with 0 problems.
+3. With the catalogues' text at hand, compare with the mills' published second moments:
+   `python3 tools/compare_published_ix.py hr.txt dct.txt`. Any section outside the published
+   rounding needs a reason in SOURCES.md.
+4. By hand, in the app: add the folder in **Preferences > Tools > Frames > Profile folders**; its
+   count must be the README's total. Build a member from a few sections and look at them.
+
+### Confirmations
+
+| Date | SolidCraft | Result |
+|---|---|---|
+| 27 Nov 2026 | `weldments-upstream` at 8253f99 | Read 496 of 496, none skipped. Every profile built a 1 m member as one solid, volume = area × 1000. SolidCraft against the checker: area, mass, Ixx and Iyy agree to 5e-14 (rounding). Published Ix: 368 sections compared, 366 within the published rounding; `75x75x5EA` +0.76 % and `75x50x6UA` +0.12 % (see SOURCES.md). |

@@ -74,7 +74,8 @@ Read before changing anything:
 
 ## Confirming in SolidCraft
 
-The checker copies SolidCraft's rules; the real test is SolidCraft reading the folder. Add
-`profiles` as a profile folder (Preferences > Tools > Frames > Profile folders): its count must be
-the README total. Then build a member from a few sections and compare its mass with the README's
-kg/m. See docs/checking.md.
+After a batch of changes, confirm the library in SolidCraft itself (docs/checking.md,
+"Confirming in SolidCraft"): run `tools/solidcraft/confirm_library.rs` inside a SolidCraft checkout
+(pasted temporarily, removed afterwards), then `tools/compare_solidcraft.py` on its report, and,
+with the catalogues' text, `tools/compare_published_ix.py`. Add a row to the Confirmations table
+in docs/checking.md with the date, the SolidCraft commit and the result.

@@ -645,7 +645,13 @@ python3 tools/readme_list.py --check     # this README's list matches the profil
 ```
 
 All three run on every push and pull request. [docs/checking.md](docs/checking.md) explains what
-each check proves, what it can't, and how to confirm a section in SolidCraft itself.
+each check proves and what it can't.
+
+**Confirmed in SolidCraft** (27 November 2026): SolidCraft read all 496 profiles from the folder,
+built a member from every one, and its area, mass and second moments agree with the checker's to
+rounding. Against the mills' published second moments of area, 366 of 368 sections are within the
+published rounding; the two that aren't are explained in [SOURCES.md](SOURCES.md). The procedure and
+the record are in [docs/checking.md](docs/checking.md#confirming-in-solidcraft).
 
 ## Documentation
 
