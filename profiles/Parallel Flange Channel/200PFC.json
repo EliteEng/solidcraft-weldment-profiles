@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "200PFC",
+      "category": [
+        "Parallel Flange Channel"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "channel",
+          "height": "200 mm",
+          "width": "75 mm",
+          "web": "6 mm",
+          "flange": "12 mm",
+          "root_radius": "12 mm"
+        }
+      },
+      "description": "200 x 75 PFC, AS/NZS 3679.1 Grade 300, 22.9 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

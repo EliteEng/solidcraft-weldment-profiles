@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "230PFC",
+      "category": [
+        "Parallel Flange Channel"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "channel",
+          "height": "230 mm",
+          "width": "75 mm",
+          "web": "6.5 mm",
+          "flange": "12 mm",
+          "root_radius": "12 mm"
+        }
+      },
+      "description": "230 x 75 PFC, AS/NZS 3679.1 Grade 300, 25.1 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}
