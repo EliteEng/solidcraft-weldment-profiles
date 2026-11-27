@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "125x125x8EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "125 mm",
+          "height": "125 mm",
+          "thickness": "7.8 mm",
+          "root_radius": "10.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "125 x 125 x 8 EA (7.8 mm actual), AS/NZS 3679.1, 14.9 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

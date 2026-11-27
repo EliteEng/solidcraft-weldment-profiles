@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100x50x4.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "50 mm",
+          "height": "100 mm",
+          "wall": "4.0 mm",
+          "outer_radius": "10 mm",
+          "inner_radius": "6 mm"
+        }
+      },
+      "description": "100 x 50 x 4.0 RHS, AS/NZS 1163 C450L0, 8.49 kg/m"
+    }
+  ]
+}

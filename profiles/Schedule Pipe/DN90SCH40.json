@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN90SCH40",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "101.6 mm",
+          "wall": "5.74 mm"
+        }
+      },
+      "description": "DN90 (NPS 3-1/2) Schedule 40 pipe, ASME B36.10, 101.6 x 5.74, 13.57 kg/m"
+    }
+  ]
+}

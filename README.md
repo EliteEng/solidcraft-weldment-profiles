@@ -6,25 +6,33 @@ Frame Member: each profile built from its defining dimensions, cited to its sour
 Every profile is a SolidCraft frame profile file that uses one of SolidCraft's built-in section
 kinds, so it builds the exact section (root and toe radii included) and SolidCraft works out its
 mass and properties from that shape. A checker in this repository computes each section's
-properties independently from the same dimensions and compares its mass with the published
-figure, so a mistyped dimension shows up before anyone builds a frame from it.
+properties independently from the same dimensions and compares its mass and gross area with the published
+figures, so a mistyped dimension shows up before anyone builds a frame from it.
 
 ## What's here
 
-| Folder | Sections | Standard | Status |
+496 sections, each checked against its source's published mass or gross area:
+
+| Folder | Sections | Standard | Count |
 |---|---|---|---|
-| `profiles/Parallel Flange Channel` | 75 to 380 PFC | AS/NZS 3679.1 | 10 sizes, masses checked |
+| `Universal Beam` | 150 UB to 610 UB | AS/NZS 3679.1 | 28 |
+| `Universal Column` | 100 UC to 310 UC | AS/NZS 3679.1 | 13 |
+| `Parallel Flange Channel` | 75 PFC to 380 PFC | AS/NZS 3679.1 | 10 |
+| `Equal Angle` | 25 x 25 x 3 to 200 x 200 x 26 EA | AS/NZS 3679.1 | 46 |
+| `Unequal Angle` | 65 x 50 x 5 to 150 x 100 x 12 UA | AS/NZS 3679.1 | 19 |
+| `Square Hollow Section` | 20 x 20 to 400 x 400 SHS | AS/NZS 1163 | 90 |
+| `Rectangular Hollow Section` | 50 x 20 to 400 x 300 RHS | AS/NZS 1163 | 89 |
+| `Circular Hollow Section` | 26.9 to 508 CHS | AS/NZS 1163 | 73 |
+| `Flat Bar` | 20 x 10 to 150 x 25 | AS/NZS 3679.1 | 66 |
+| `Square Bar` | 10 to 40 | AS/NZS 3679.1 | 6 |
+| `Round Bar` | 10 to 90 | AS/NZS 3679.1 | 26 |
+| `Schedule Pipe` | DN15 to DN300, Schedules 40 and 80 | ASME B36.10 | 30 |
 
-Planned next, as their sources are added (see [SOURCES.md](SOURCES.md)):
+Names follow the usual Australian designations: `610UB125`, `310UC158`, `200PFC`,
+`100x100x10EA`, `150x90x8UA`, `100x100x5.0SHS`, `150x50x3.0RHS`, `88.9x5.0CHS`, `50x6FL`,
+`20SQ`, `20RB`, `DN50SCH40`. Taper flange beams are left out: they are rarely stocked now.
 
-- AS/NZS 3679.1 hot rolled: universal beams and columns (UB, UC), equal and unequal angles (EA, UA),
-  taper flange beams (TFB, once SolidCraft's I beam takes a flange slope)
-- AS/NZS 1163 hollow sections: square, rectangular and circular (SHS, RHS, CHS)
-- Flat bar, square bar and round bar
-- Schedule pipe (nominal bore sizes by schedule)
-- Other countries' standard sizes later
-
-Profile names follow the usual Australian designations (`200PFC`, `150x90x8UA`, `100x100x5SHS`).
+Other countries' standard sizes may follow.
 
 ## Using it in SolidCraft
 

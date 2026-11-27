@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "90x12FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "90 mm",
+          "height": "12 mm"
+        }
+      },
+      "description": "90 x 12 flat bar, 8.48 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

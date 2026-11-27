@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "17RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "17 mm"
+        }
+      },
+      "description": "17 round bar, 1.78 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

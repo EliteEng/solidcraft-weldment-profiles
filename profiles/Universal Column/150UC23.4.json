@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150UC23.4",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "152.4 mm",
+          "width": "152.0 mm",
+          "flange": "6.8 mm",
+          "web": "6.1 mm",
+          "root_radius": "8.9 mm"
+        }
+      },
+      "description": "150 UC 23.4, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

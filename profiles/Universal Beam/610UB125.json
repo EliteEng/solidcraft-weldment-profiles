@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "610UB125",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "611.6 mm",
+          "width": "229.0 mm",
+          "flange": "19.6 mm",
+          "web": "11.9 mm",
+          "root_radius": "14.0 mm"
+        }
+      },
+      "description": "610 UB 125, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

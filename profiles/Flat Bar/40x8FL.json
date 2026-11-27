@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "40x8FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "40 mm",
+          "height": "8 mm"
+        }
+      },
+      "description": "40 x 8 flat bar, 2.51 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

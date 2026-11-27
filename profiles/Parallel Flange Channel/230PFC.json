@@ -12,12 +12,12 @@
           "kind": "channel",
           "height": "230 mm",
           "width": "75 mm",
+          "flange": "12.0 mm",
           "web": "6.5 mm",
-          "flange": "12 mm",
-          "root_radius": "12 mm"
+          "root_radius": "12.0 mm"
         }
       },
-      "description": "230 x 75 PFC, AS/NZS 3679.1 Grade 300, 25.1 kg/m",
+      "description": "230 x 75 PFC, AS/NZS 3679.1, 25.1 kg/m",
       "stock_length": "12 m"
     }
   ]

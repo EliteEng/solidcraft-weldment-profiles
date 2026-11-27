@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100UC14.8",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "97.0 mm",
+          "width": "99.0 mm",
+          "flange": "7.0 mm",
+          "web": "5.0 mm",
+          "root_radius": "10.0 mm"
+        }
+      },
+      "description": "100 UC 14.8, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

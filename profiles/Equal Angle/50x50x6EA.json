@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50x50x6EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "50 mm",
+          "height": "50 mm",
+          "thickness": "6.0 mm",
+          "root_radius": "6.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "50 x 50 x 6 EA (6.0 mm actual), AS/NZS 3679.1, 4.46 kg/m",
+      "stock_length": "9 m"
+    }
+  ]
+}

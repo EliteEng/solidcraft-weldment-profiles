@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "55x55x6EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "55 mm",
+          "height": "55 mm",
+          "thickness": "6.0 mm",
+          "root_radius": "6.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "55 x 55 x 6 EA (6.0 mm actual), AS/NZS 3679.1, 4.93 kg/m",
+      "stock_length": "9 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "125x75x2.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "75 mm",
+          "height": "125 mm",
+          "wall": "2.0 mm",
+          "outer_radius": "4 mm",
+          "inner_radius": "2 mm"
+        }
+      },
+      "description": "125 x 75 x 2.0 RHS, AS/NZS 1163 C450L0, 6.07 kg/m"
+    }
+  ]
+}

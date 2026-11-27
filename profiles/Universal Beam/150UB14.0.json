@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150UB14.0",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "150.0 mm",
+          "width": "75.0 mm",
+          "flange": "7.0 mm",
+          "web": "5.0 mm",
+          "root_radius": "8.0 mm"
+        }
+      },
+      "description": "150 UB 14.0, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

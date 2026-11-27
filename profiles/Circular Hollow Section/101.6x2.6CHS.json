@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "101.6x2.6CHS",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "101.6 mm",
+          "wall": "2.6 mm"
+        }
+      },
+      "description": "101.6 x 2.6 CHS, AS/NZS 1163 C350L0, 6.35 kg/m"
+    }
+  ]
+}

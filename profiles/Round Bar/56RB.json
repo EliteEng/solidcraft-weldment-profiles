@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "56RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "56 mm"
+        }
+      },
+      "description": "56 round bar, 19.3 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

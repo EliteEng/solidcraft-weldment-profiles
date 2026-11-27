@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "75x50x8UA",
+      "category": [
+        "Unequal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "75 mm",
+          "height": "50 mm",
+          "thickness": "7.8 mm",
+          "root_radius": "7.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "75 x 50 x 8 UA (7.8 mm actual), AS/NZS 3679.1, 7.23 kg/m"
+    }
+  ]
+}

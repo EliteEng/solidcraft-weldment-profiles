@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "40x40x3.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "40 mm",
+          "height": "40 mm",
+          "wall": "3.0 mm",
+          "outer_radius": "6 mm",
+          "inner_radius": "3 mm"
+        }
+      },
+      "description": "40 x 40 x 3.0 SHS, AS/NZS 1163 C350L0/C450L0, 3.30 kg/m"
+    }
+  ]
+}

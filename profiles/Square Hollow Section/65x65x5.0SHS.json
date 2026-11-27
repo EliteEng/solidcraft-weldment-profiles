@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "65x65x5.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "65 mm",
+          "height": "65 mm",
+          "wall": "5.0 mm",
+          "outer_radius": "12.5 mm",
+          "inner_radius": "7.5 mm"
+        }
+      },
+      "description": "65 x 65 x 5.0 SHS, AS/NZS 1163 C450L0, 8.75 kg/m"
+    }
+  ]
+}

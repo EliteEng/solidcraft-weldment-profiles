@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "400x300x16.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "300 mm",
+          "height": "400 mm",
+          "wall": "16.0 mm",
+          "outer_radius": "40 mm",
+          "inner_radius": "24 mm"
+        }
+      },
+      "description": "400 x 300 x 16.0 RHS, AS/NZS 1163 C450L0, 161 kg/m"
+    }
+  ]
+}

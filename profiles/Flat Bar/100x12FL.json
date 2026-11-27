@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100x12FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "100 mm",
+          "height": "12 mm"
+        }
+      },
+      "description": "100 x 12 flat bar, 9.42 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

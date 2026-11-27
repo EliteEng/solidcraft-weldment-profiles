@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "75x75x10EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "75 mm",
+          "height": "75 mm",
+          "thickness": "9.5 mm",
+          "root_radius": "8.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "75 x 75 x 10 EA (9.5 mm actual), AS/NZS 3679.1, 10.5 kg/m",
+      "stock_length": "9 m"
+    }
+  ]
+}

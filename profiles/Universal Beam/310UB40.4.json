@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "310UB40.4",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "304.0 mm",
+          "width": "165.0 mm",
+          "flange": "10.2 mm",
+          "web": "6.1 mm",
+          "root_radius": "11.4 mm"
+        }
+      },
+      "description": "310 UB 40.4, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

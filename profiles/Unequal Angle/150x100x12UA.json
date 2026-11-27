@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x100x12UA",
+      "category": [
+        "Unequal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "150 mm",
+          "height": "100 mm",
+          "thickness": "12.0 mm",
+          "root_radius": "10.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "150 x 100 x 12 UA (12.0 mm actual), AS/NZS 3679.1, 22.5 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

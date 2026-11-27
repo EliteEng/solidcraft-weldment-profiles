@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100x75x10UA",
+      "category": [
+        "Unequal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "100 mm",
+          "height": "75 mm",
+          "thickness": "9.5 mm",
+          "root_radius": "8.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "100 x 75 x 10 UA (9.5 mm actual), AS/NZS 3679.1, 12.4 kg/m"
+    }
+  ]
+}

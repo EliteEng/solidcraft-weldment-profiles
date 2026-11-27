@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "65RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "65 mm"
+        }
+      },
+      "description": "65 round bar, 26.0 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100x100x2.5SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "100 mm",
+          "height": "100 mm",
+          "wall": "2.5 mm",
+          "outer_radius": "5 mm",
+          "inner_radius": "2.5 mm"
+        }
+      },
+      "description": "100 x 100 x 2.5 SHS, AS/NZS 1163 C450L0, 7.53 kg/m"
+    }
+  ]
+}

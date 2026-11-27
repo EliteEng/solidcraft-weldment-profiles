@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "127x51x6.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "51 mm",
+          "height": "127 mm",
+          "wall": "6.0 mm",
+          "outer_radius": "15 mm",
+          "inner_radius": "9 mm"
+        }
+      },
+      "description": "127 x 51 x 6.0 RHS, AS/NZS 1163 C450L0, 14.7 kg/m"
+    }
+  ]
+}

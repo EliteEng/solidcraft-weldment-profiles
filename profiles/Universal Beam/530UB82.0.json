@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "530UB82.0",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "528.2 mm",
+          "width": "209.0 mm",
+          "flange": "13.2 mm",
+          "web": "9.6 mm",
+          "root_radius": "14.0 mm"
+        }
+      },
+      "description": "530 UB 82.0, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

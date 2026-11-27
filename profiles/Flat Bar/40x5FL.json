@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "40x5FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "40 mm",
+          "height": "5 mm"
+        }
+      },
+      "description": "40 x 5 flat bar, 1.57 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -12,12 +12,12 @@
           "kind": "channel",
           "height": "300 mm",
           "width": "90 mm",
-          "web": "8 mm",
-          "flange": "16 mm",
-          "root_radius": "15 mm"
+          "flange": "16.0 mm",
+          "web": "8.0 mm",
+          "root_radius": "14.0 mm"
         }
       },
-      "description": "300 x 90 PFC, AS/NZS 3679.1 Grade 300, 40.1 kg/m",
+      "description": "300 x 90 PFC, AS/NZS 3679.1, 40.1 kg/m",
       "stock_length": "12 m"
     }
   ]

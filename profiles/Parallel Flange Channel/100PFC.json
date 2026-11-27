@@ -12,12 +12,12 @@
           "kind": "channel",
           "height": "100 mm",
           "width": "50 mm",
-          "web": "4.2 mm",
           "flange": "6.7 mm",
-          "root_radius": "8 mm"
+          "web": "4.2 mm",
+          "root_radius": "8.0 mm"
         }
       },
-      "description": "100 x 50 PFC, AS/NZS 3679.1 Grade 300, 8.33 kg/m",
+      "description": "100 x 50 PFC, AS/NZS 3679.1, 8.33 kg/m",
       "stock_length": "12 m"
     }
   ]

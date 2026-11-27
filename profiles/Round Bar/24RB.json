@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "24RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "24 mm"
+        }
+      },
+      "description": "24 round bar, 3.55 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "65x35x3.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "35 mm",
+          "height": "65 mm",
+          "wall": "3.0 mm",
+          "outer_radius": "6 mm",
+          "inner_radius": "3 mm"
+        }
+      },
+      "description": "65 x 35 x 3.0 RHS, AS/NZS 1163 C350L0/C450L0, 4.25 kg/m"
+    }
+  ]
+}

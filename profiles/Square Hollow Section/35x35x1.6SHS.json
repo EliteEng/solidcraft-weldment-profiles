@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "35x35x1.6SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "35 mm",
+          "height": "35 mm",
+          "wall": "1.6 mm",
+          "outer_radius": "3.2 mm",
+          "inner_radius": "1.6 mm"
+        }
+      },
+      "description": "35 x 35 x 1.6 SHS, AS/NZS 1163 C350L0/C450L0, 1.63 kg/m"
+    }
+  ]
+}

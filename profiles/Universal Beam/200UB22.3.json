@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "200UB22.3",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "201.6 mm",
+          "width": "133.0 mm",
+          "flange": "7.0 mm",
+          "web": "5.0 mm",
+          "root_radius": "8.9 mm"
+        }
+      },
+      "description": "200 UB 22.3, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

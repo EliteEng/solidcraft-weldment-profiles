@@ -11,8 +11,9 @@ For each profile file under ``profiles/`` this script:
    radii included) and computes its properties from it by Green's theorem: area, centroid,
    second moments of area and elastic section moduli about the centroidal axes, and mass per
    metre at 7850 kg/m^3;
-3. compares the mass with the published figure in ``check/published.csv`` where one is given,
-   and fails when they disagree by more than the published figure's rounding allows.
+3. compares the mass, and the gross area where the source gives one, with the published figures
+   in ``check/published.csv``, and fails when they disagree by more than the published figure's
+   rounding allows.
 
 The properties are computed here from the dimensions, never copied, so a mistyped dimension
 shows up as a mismatch with the published mass. Run with ``--table`` to print every profile's
@@ -363,7 +364,16 @@ def check_file(path: Path, pub: dict, seen: dict) -> tuple[list[tuple[str, Prope
             errors.append(f"{where}: {e}")
             continue
         rows.append((name, props))
-        if name in pub:
+        if name in pub and (text := pub[name].get("area_mm2", "").strip()):
+            want = float(text)
+            # Published to three significant figures: half a unit in the third.
+            allow = max(0.5 * 10 ** (math.floor(math.log10(want)) - 2), 0.5)
+            if abs(props.area - want) > allow:
+                errors.append(
+                    f"{where}: area {props.area:.1f} mm^2 from its dimensions, published {text} mm^2 "
+                    f"({pub[name]['source']}): check the dimensions"
+                )
+        if name in pub and pub[name].get("mass_kg_m", "").strip():
             text = pub[name]["mass_kg_m"].strip()
             want = float(text)
             # Half a unit in the last place the figure was published to, and at least 0.5 %.
@@ -404,8 +414,10 @@ def main(argv: list[str]) -> int:
                 csv.writer(f).writerows([header] + table)
     for e in errors:
         print(f"error: {e}")
-    checked = sum(1 for n, _ in all_rows if n in pub)
-    print(f"{len(all_rows)} profiles, {checked} checked against a published mass, {len(errors)} errors")
+    masses = sum(1 for n, _ in all_rows if pub.get(n, {}).get("mass_kg_m", "").strip())
+    areas = sum(1 for n, _ in all_rows if pub.get(n, {}).get("area_mm2", "").strip())
+    unchecked = [n for n, _ in all_rows if not (pub.get(n, {}).get("mass_kg_m", "").strip() or pub.get(n, {}).get("area_mm2", "").strip())]
+    print(f"{len(all_rows)} profiles: {masses} checked against a published mass, {areas} against a published area, {len(unchecked)} against neither{': ' + ', '.join(unchecked) if unchecked else ''}; {len(errors)} errors")
     return 1 if errors else 0
 
 

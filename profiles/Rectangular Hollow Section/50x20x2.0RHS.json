@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50x20x2.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "20 mm",
+          "height": "50 mm",
+          "wall": "2.0 mm",
+          "outer_radius": "4 mm",
+          "inner_radius": "2 mm"
+        }
+      },
+      "description": "50 x 20 x 2.0 RHS, AS/NZS 1163 C350L0/C450L0, 1.99 kg/m"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "60RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "60 mm"
+        }
+      },
+      "description": "60 round bar, 22.2 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

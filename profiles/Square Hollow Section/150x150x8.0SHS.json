@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x150x8.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "150 mm",
+          "height": "150 mm",
+          "wall": "8.0 mm",
+          "outer_radius": "20 mm",
+          "inner_radius": "12 mm"
+        }
+      },
+      "description": "150 x 150 x 8.0 SHS, AS/NZS 1163 C450L0, 33.9 kg/m"
+    }
+  ]
+}

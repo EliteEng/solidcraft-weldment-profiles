@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "12SQ",
+      "category": [
+        "Square Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "12 mm",
+          "height": "12 mm"
+        }
+      },
+      "description": "12 square bar, 1.13 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50x50x3.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "50 mm",
+          "height": "50 mm",
+          "wall": "3.0 mm",
+          "outer_radius": "6 mm",
+          "inner_radius": "3 mm"
+        }
+      },
+      "description": "50 x 50 x 3.0 SHS, AS/NZS 1163 C350L0, 4.25 kg/m"
+    }
+  ]
+}

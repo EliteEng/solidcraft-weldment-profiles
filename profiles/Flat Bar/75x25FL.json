@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "75x25FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "75 mm",
+          "height": "25 mm"
+        }
+      },
+      "description": "75 x 25 flat bar, 14.7 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

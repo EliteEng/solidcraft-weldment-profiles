@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "250x250x12.5SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "250 mm",
+          "height": "250 mm",
+          "wall": "12.5 mm",
+          "outer_radius": "31.25 mm",
+          "inner_radius": "18.75 mm"
+        }
+      },
+      "description": "250 x 250 x 12.5 SHS, AS/NZS 1163 C450L0, 89.0 kg/m"
+    }
+  ]
+}

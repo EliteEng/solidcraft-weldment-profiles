@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "45x45x6EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "45 mm",
+          "height": "45 mm",
+          "thickness": "6.0 mm",
+          "root_radius": "5.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "45 x 45 x 6 EA (6.0 mm actual), AS/NZS 3679.1, 3.97 kg/m"
+    }
+  ]
+}

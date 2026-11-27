@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x90x10UA",
+      "category": [
+        "Unequal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "150 mm",
+          "height": "90 mm",
+          "thickness": "9.5 mm",
+          "root_radius": "10.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "150 x 90 x 10 UA (9.5 mm actual), AS/NZS 3679.1, 17.3 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

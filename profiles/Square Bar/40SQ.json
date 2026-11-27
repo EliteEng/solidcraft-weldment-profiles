@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "40SQ",
+      "category": [
+        "Square Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "40 mm",
+          "height": "40 mm"
+        }
+      },
+      "description": "40 square bar, 12.5 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

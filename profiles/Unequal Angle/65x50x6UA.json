@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "65x50x6UA",
+      "category": [
+        "Unequal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "65 mm",
+          "height": "50 mm",
+          "thickness": "6.0 mm",
+          "root_radius": "6.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "65 x 50 x 6 UA (6.0 mm actual), AS/NZS 3679.1, 5.16 kg/m"
+    }
+  ]
+}

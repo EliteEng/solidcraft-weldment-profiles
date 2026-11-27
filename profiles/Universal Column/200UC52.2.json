@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "200UC52.2",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "206.4 mm",
+          "width": "204.0 mm",
+          "flange": "12.5 mm",
+          "web": "8.0 mm",
+          "root_radius": "11.4 mm"
+        }
+      },
+      "description": "200 UC 52.2, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

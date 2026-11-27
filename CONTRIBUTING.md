@@ -37,8 +37,10 @@
    }
    ```
 
-3. **Add its published mass** to `check/published.csv`: `name,source,mass_kg_m`, written as the
-   source writes it (its decimals set the tolerance).
+3. **Add its published figures** to `check/published.csv`: `name,source,mass_kg_m,area_mm2`,
+   written as the source writes them (the mass's decimals set its tolerance; an area is taken to
+   three significant figures). Leave a figure empty where the source has none, or where it is a
+   nominal label rather than a mass (a UB's or UC's kg/m), and say why in SOURCES.md.
 4. **Run the checks** and fix any mismatch by re-reading the source, never by changing the mass:
 
    ```bash

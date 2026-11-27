@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x50x3.0RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "50 mm",
+          "height": "150 mm",
+          "wall": "3.0 mm",
+          "outer_radius": "6 mm",
+          "inner_radius": "3 mm"
+        }
+      },
+      "description": "150 x 50 x 3.0 RHS, AS/NZS 1163 C450L0, 8.96 kg/m"
+    }
+  ]
+}

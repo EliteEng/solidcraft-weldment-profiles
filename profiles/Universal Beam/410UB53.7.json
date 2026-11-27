@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "410UB53.7",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "402.6 mm",
+          "width": "178.0 mm",
+          "flange": "10.9 mm",
+          "web": "7.6 mm",
+          "root_radius": "11.4 mm"
+        }
+      },
+      "description": "410 UB 53.7, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

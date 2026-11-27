@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "10RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "10 mm"
+        }
+      },
+      "description": "10 round bar, 0.616 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

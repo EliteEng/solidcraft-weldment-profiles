@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "25x25x3EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "25 mm",
+          "height": "25 mm",
+          "thickness": "3.0 mm",
+          "root_radius": "5.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "25 x 25 x 3 EA (3.0 mm actual), AS/NZS 3679.1, 1.12 kg/m"
+    }
+  ]
+}

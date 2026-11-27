@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "460UB82.1",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "460.4 mm",
+          "width": "191.0 mm",
+          "flange": "16.0 mm",
+          "web": "9.9 mm",
+          "root_radius": "11.4 mm"
+        }
+      },
+      "description": "460 UB 82.1, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

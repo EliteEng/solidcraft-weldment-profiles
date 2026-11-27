@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x150x12EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "150 mm",
+          "height": "150 mm",
+          "thickness": "12.0 mm",
+          "root_radius": "13.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "150 x 150 x 12 EA (12.0 mm actual), AS/NZS 3679.1, 27.3 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

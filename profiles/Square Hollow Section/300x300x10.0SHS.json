@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "300x300x10.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "300 mm",
+          "height": "300 mm",
+          "wall": "10.0 mm",
+          "outer_radius": "25 mm",
+          "inner_radius": "15 mm"
+        }
+      },
+      "description": "300 x 300 x 10.0 SHS, AS/NZS 1163 C450L0, 88.4 kg/m"
+    }
+  ]
+}

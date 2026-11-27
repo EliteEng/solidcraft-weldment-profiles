@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "20x10FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "20 mm",
+          "height": "10 mm"
+        }
+      },
+      "description": "20 x 10 flat bar, 1.57 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

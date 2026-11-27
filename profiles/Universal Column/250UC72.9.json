@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "250UC72.9",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "253.8 mm",
+          "width": "254.0 mm",
+          "flange": "14.2 mm",
+          "web": "8.6 mm",
+          "root_radius": "14.0 mm"
+        }
+      },
+      "description": "250 UC 72.9, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

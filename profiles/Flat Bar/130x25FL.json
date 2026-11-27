@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "130x25FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "130 mm",
+          "height": "25 mm"
+        }
+      },
+      "description": "130 x 25 flat bar, 25.5 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

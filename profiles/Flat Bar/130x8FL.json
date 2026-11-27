@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "130x8FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "130 mm",
+          "height": "8 mm"
+        }
+      },
+      "description": "130 x 8 flat bar, 8.16 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

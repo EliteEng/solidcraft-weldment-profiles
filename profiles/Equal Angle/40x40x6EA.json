@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "40x40x6EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "40 mm",
+          "height": "40 mm",
+          "thickness": "6.0 mm",
+          "root_radius": "5.0 mm",
+          "toe_radius": "3.0 mm"
+        }
+      },
+      "description": "40 x 40 x 6 EA (6.0 mm actual), AS/NZS 3679.1, 3.50 kg/m"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "20RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "20 mm"
+        }
+      },
+      "description": "20 round bar, 2.46 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

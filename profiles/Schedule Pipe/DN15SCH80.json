@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN15SCH80",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "21.3 mm",
+          "wall": "3.73 mm"
+        }
+      },
+      "description": "DN15 (NPS 1/2) Schedule 80 pipe, ASME B36.10, 21.3 x 3.73, 1.62 kg/m"
+    }
+  ]
+}

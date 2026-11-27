@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "200UC46.2",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "203.4 mm",
+          "width": "203.0 mm",
+          "flange": "11.0 mm",
+          "web": "7.3 mm",
+          "root_radius": "11.4 mm"
+        }
+      },
+      "description": "200 UC 46.2, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

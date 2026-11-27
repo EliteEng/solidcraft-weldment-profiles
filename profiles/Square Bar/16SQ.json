@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "16SQ",
+      "category": [
+        "Square Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "16 mm",
+          "height": "16 mm"
+        }
+      },
+      "description": "16 square bar, 2.01 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN80SCH80",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "88.9 mm",
+          "wall": "7.62 mm"
+        }
+      },
+      "description": "DN80 (NPS 3) Schedule 80 pipe, ASME B36.10, 88.9 x 7.62, 15.27 kg/m"
+    }
+  ]
+}

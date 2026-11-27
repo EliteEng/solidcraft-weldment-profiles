@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "250UB25.7",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "248.0 mm",
+          "width": "124.0 mm",
+          "flange": "8.0 mm",
+          "web": "5.0 mm",
+          "root_radius": "12.0 mm"
+        }
+      },
+      "description": "250 UB 25.7, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

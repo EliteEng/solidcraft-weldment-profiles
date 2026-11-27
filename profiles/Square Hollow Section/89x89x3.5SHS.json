@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "89x89x3.5SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "89 mm",
+          "height": "89 mm",
+          "wall": "3.5 mm",
+          "outer_radius": "8.75 mm",
+          "inner_radius": "5.25 mm"
+        }
+      },
+      "description": "89 x 89 x 3.5 SHS, AS/NZS 1163 C450L0, 9.07 kg/m"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "90x90x10EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "90 mm",
+          "height": "90 mm",
+          "thickness": "9.5 mm",
+          "root_radius": "8.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "90 x 90 x 10 EA (9.5 mm actual), AS/NZS 3679.1, 12.7 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

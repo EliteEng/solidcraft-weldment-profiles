@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "150x25FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "150 mm",
+          "height": "25 mm"
+        }
+      },
+      "description": "150 x 25 flat bar, 29.4 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN65SCH40",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "73.0 mm",
+          "wall": "5.16 mm"
+        }
+      },
+      "description": "DN65 (NPS 2-1/2) Schedule 40 pipe, ASME B36.10, 73.0 x 5.16, 8.63 kg/m"
+    }
+  ]
+}

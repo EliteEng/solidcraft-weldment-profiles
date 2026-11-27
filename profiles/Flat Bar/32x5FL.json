@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "32x5FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "32 mm",
+          "height": "5 mm"
+        }
+      },
+      "description": "32 x 5 flat bar, 1.26 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

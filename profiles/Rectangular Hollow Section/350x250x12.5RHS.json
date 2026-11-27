@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "350x250x12.5RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "250 mm",
+          "height": "350 mm",
+          "wall": "12.5 mm",
+          "outer_radius": "31.25 mm",
+          "inner_radius": "18.75 mm"
+        }
+      },
+      "description": "350 x 250 x 12.5 RHS, AS/NZS 1163 C450L0, 109 kg/m"
+    }
+  ]
+}

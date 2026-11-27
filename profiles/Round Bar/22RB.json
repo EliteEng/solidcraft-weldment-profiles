@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "22RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "22 mm"
+        }
+      },
+      "description": "22 round bar, 2.98 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

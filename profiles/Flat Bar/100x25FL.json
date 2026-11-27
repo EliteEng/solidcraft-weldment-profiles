@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "100x25FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "100 mm",
+          "height": "25 mm"
+        }
+      },
+      "description": "100 x 25 flat bar, 19.6 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

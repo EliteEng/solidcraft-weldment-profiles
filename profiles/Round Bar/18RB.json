@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "18RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "18 mm"
+        }
+      },
+      "description": "18 round bar, 1.99 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

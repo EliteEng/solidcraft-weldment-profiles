@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "25x12FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "25 mm",
+          "height": "12 mm"
+        }
+      },
+      "description": "25 x 12 flat bar, 2.36 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

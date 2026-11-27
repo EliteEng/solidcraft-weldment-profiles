@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN250SCH40",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "273.1 mm",
+          "wall": "9.27 mm"
+        }
+      },
+      "description": "DN250 (NPS 10) Schedule 40 pipe, ASME B36.10, 273.1 x 9.27, 60.31 kg/m"
+    }
+  ]
+}

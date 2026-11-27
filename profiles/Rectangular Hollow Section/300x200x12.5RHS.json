@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "300x200x12.5RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "200 mm",
+          "height": "300 mm",
+          "wall": "12.5 mm",
+          "outer_radius": "31.25 mm",
+          "inner_radius": "18.75 mm"
+        }
+      },
+      "description": "300 x 200 x 12.5 RHS, AS/NZS 1163 C450L0, 89.0 kg/m"
+    }
+  ]
+}

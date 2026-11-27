@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50x16FL",
+      "category": [
+        "Flat Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "bar",
+          "width": "50 mm",
+          "height": "16 mm"
+        }
+      },
+      "description": "50 x 16 flat bar, 6.28 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

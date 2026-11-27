@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "610UB101",
+      "category": [
+        "Universal Beam"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "602.0 mm",
+          "width": "228.0 mm",
+          "flange": "14.8 mm",
+          "web": "10.6 mm",
+          "root_radius": "14.0 mm"
+        }
+      },
+      "description": "610 UB 101, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "76x38x2.5RHS",
+      "category": [
+        "Rectangular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "38 mm",
+          "height": "76 mm",
+          "wall": "2.5 mm",
+          "outer_radius": "5 mm",
+          "inner_radius": "2.5 mm"
+        }
+      },
+      "description": "76 x 38 x 2.5 RHS, AS/NZS 1163 C450L0, 4.15 kg/m"
+    }
+  ]
+}

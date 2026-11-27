@@ -12,12 +12,12 @@
           "kind": "channel",
           "height": "75 mm",
           "width": "40 mm",
-          "web": "3.8 mm",
           "flange": "6.1 mm",
-          "root_radius": "8 mm"
+          "web": "3.8 mm",
+          "root_radius": "8.0 mm"
         }
       },
-      "description": "75 x 40 PFC, AS/NZS 3679.1 Grade 300, 5.92 kg/m",
+      "description": "75 x 40 PFC, AS/NZS 3679.1, 5.92 kg/m",
       "stock_length": "12 m"
     }
   ]

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "125x125x10.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "125 mm",
+          "height": "125 mm",
+          "wall": "10.0 mm",
+          "outer_radius": "25 mm",
+          "inner_radius": "15 mm"
+        }
+      },
+      "description": "125 x 125 x 10.0 SHS, AS/NZS 1163 C450L0, 33.4 kg/m"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "200x200x13EA",
+      "category": [
+        "Equal Angle"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "angle",
+          "width": "200 mm",
+          "height": "200 mm",
+          "thickness": "13.0 mm",
+          "root_radius": "18.0 mm",
+          "toe_radius": "5.0 mm"
+        }
+      },
+      "description": "200 x 200 x 13 EA (13.0 mm actual), AS/NZS 3679.1, 40.0 kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

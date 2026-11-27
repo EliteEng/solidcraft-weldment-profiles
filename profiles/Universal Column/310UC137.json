@@ -1,0 +1,24 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "310UC137",
+      "category": [
+        "Universal Column"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "i_beam",
+          "height": "320.6 mm",
+          "width": "309.0 mm",
+          "flange": "21.7 mm",
+          "web": "13.8 mm",
+          "root_radius": "16.5 mm"
+        }
+      },
+      "description": "310 UC 137, AS/NZS 3679.1,  kg/m",
+      "stock_length": "12 m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "400x400x12.5SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "400 mm",
+          "height": "400 mm",
+          "wall": "12.5 mm",
+          "outer_radius": "31.25 mm",
+          "inner_radius": "18.75 mm"
+        }
+      },
+      "description": "400 x 400 x 12.5 SHS, AS/NZS 1163 C450L0, 148 kg/m"
+    }
+  ]
+}

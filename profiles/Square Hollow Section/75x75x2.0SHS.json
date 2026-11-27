@@ -1,0 +1,23 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "75x75x2.0SHS",
+      "category": [
+        "Square Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "rect_tube",
+          "width": "75 mm",
+          "height": "75 mm",
+          "wall": "2.0 mm",
+          "outer_radius": "4 mm",
+          "inner_radius": "2 mm"
+        }
+      },
+      "description": "75 x 75 x 2.0 SHS, AS/NZS 1163 C450L0, 4.50 kg/m"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "DN300SCH40",
+      "category": [
+        "Schedule Pipe"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "323.9 mm",
+          "wall": "10.31 mm"
+        }
+      },
+      "description": "DN300 (NPS 12) Schedule 40 pipe, ASME B36.10, 323.9 x 10.31, 79.73 kg/m"
+    }
+  ]
+}

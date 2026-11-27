@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "90RB",
+      "category": [
+        "Round Bar"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_bar",
+          "diameter": "90 mm"
+        }
+      },
+      "description": "90 round bar, 49.9 kg/m",
+      "stock_length": "6 m"
+    }
+  ]
+}

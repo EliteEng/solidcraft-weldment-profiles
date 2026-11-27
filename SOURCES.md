@@ -1,18 +1,35 @@
 # Sources
 
-Every profile's dimensions come from a source listed here, and every published mass in
-`check/published.csv` names one of these by its id.
+Every profile's dimensions come from a source listed here, and every published figure in
+`check/published.csv` names its source by id.
 
 | Id | Source | Used for |
 |---|---|---|
-| `supplier-pfc-list` | The maintainer's steel supplier's parallel flange channel size list (AS/NZS 3679.1 Grade 300): depth, flange width, web and flange thickness, root radius and mass per metre | `profiles/Parallel Flange Channel` (75 to 380 PFC) |
+| `liberty-hrssp-9` | Liberty Steel (now InfraBuild), *Hot Rolled and Structural Steel Products*, 9th edition, October 2019. Tables 9, 11, 15, 19 and 22 (UB, UC, PFC, EA, UA: depth, widths, thicknesses, root and toe radii, mass, gross area) and Tables 3 to 5 (round, square and flat bar masses). Published on infrabuild.com. | Universal Beam, Universal Column, Parallel Flange Channel, Equal Angle, Unequal Angle, Round Bar, Square Bar, Flat Bar |
+| `atm-dcths-2013` | Australian Tube Mills (now Austube Mills), *Design Capacity Tables for Structural Steel Hollow Sections*, August 2013. Tables 3.1-1 to 3.1-6 (dimensions, mass and gross area for each grade) and Section 3.2.1.2 / Figure 3.2 (corner radii to AS/NZS 1163). Published by the Australian Steel Institute on steel.org.au. | Square, Rectangular and Circular Hollow Section |
+| `infrabuild-pipe-charts-2022` | InfraBuild, *Pipe and Fittings Data Charts*, October 2022: American Standard Steel Pipe ASME B36.10 (outside diameter, wall thickness and mass by schedule). Published on infrabuild.com. | Schedule Pipe |
 
-To be added as sections are entered (a standard or a current mill or supplier catalogue for each):
+## How the sources are read
 
-- AS/NZS 3679.1 universal beams and columns, angles, taper flange beams
-- AS/NZS 1163 cold-formed hollow sections (SHS, RHS, CHS)
-- Flat, square and round bar
-- Schedule pipe
+- **Hollow section corners** follow the DCT's Figure 3.2 (AS/NZS 1163): a wall of 3.0 mm or less
+  has an outer corner radius of 2.0t and an inner one of 1.0t; a thicker wall 2.5t and 1.5t. Each
+  profile states its radii.
+- **UB and UC designations** carry a nominal kg/m, not the mass at 7850 kg/m³ (200UB29.8's gross
+  area of 3820 mm² weighs 30.0 kg/m), so they are checked against their published gross area.
+- **Angle names** use the nominal thickness as sold (`100x100x10EA`); the profile uses the actual
+  thickness the table gives (9.5 mm).
+- **Schedule pipe**: Schedule 80 is Extra Strong up to NPS 8 (the chart leaves those Schedule 80
+  cells to the Extra Strong column), DN15 to DN300 in Schedules 40 and 80.
+- **Stock lengths** are a standard length from Liberty's Table 2: 12 m for UB, UC, PFC, 90 EA and
+  up and 150 UA; 9 m for 50 to 75 EA; 6 m for merchant bar. Sizes listed only "by enquiry", hollow
+  sections and pipe have no stock length set: set your supplier's.
 
-When adding a source, give its title, edition or date, and publisher, so anyone can find the same
-document and check the numbers.
+## Departures from the sources
+
+- `75x75x5EA`: the table gives a 5.0 mm toe radius on a 4.6 mm leg (a full round toe). SolidCraft
+  takes a toe radius of at most the thickness, so it is 4.6 mm here; the area comes out 0.2 %
+  above the table's (673.5 for 672 mm²), so this one is checked by mass only.
+- `10SQ`: the table lists 0.790 kg/m, but a 10 mm square bar is 100 mm², 0.785 kg/m at 7850 kg/m³.
+  Its mass is not checked.
+- `300PFC` and `380PFC` were first entered from a supplier's size list with a 15 mm root radius;
+  Liberty's Table 15 gives 14.0 mm, which is used. (The mass alone could not tell them apart.)

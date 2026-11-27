@@ -1,0 +1,20 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "48.3x2.3CHS",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "48.3 mm",
+          "wall": "2.3 mm"
+        }
+      },
+      "description": "48.3 x 2.3 CHS, AS/NZS 1163 C350L0, 2.61 kg/m"
+    }
+  ]
+}
