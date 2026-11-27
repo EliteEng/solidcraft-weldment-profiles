@@ -23,7 +23,7 @@ Open a category to see every section in it.
 
 <!-- library-list:start -->
 
-502 sections in 12 categories. Masses are worked out from each section's dimensions at 7850 kg/m³.
+517 sections in 12 categories. Masses are worked out from each section's dimensions at 7850 kg/m³.
 
 | Category | Sections | Smallest | Largest |
 |---|---:|---|---|
@@ -38,7 +38,7 @@ Open a category to see every section in it.
 | Flat Bar | 66 | `20x10FL` | `150x25FL` |
 | Square Bar | 6 | `10SQ` | `40SQ` |
 | Round Bar | 26 | `10RB` | `90RB` |
-| Schedule Pipe | 36 | `DN15SCH40` | `DN300SCH120` |
+| Schedule Pipe | 51 | `DN15SCH10` | `DN300SCH120` |
 
 <details><summary><b>Universal Beam</b> (28)</summary>
 
@@ -583,43 +583,58 @@ Open a category to see every section in it.
 
 </details>
 
-<details><summary><b>Schedule Pipe</b> (36)</summary>
+<details><summary><b>Schedule Pipe</b> (51)</summary>
 
 | Name | Description | kg/m | Stock length |
 |---|---|---:|---|
+| `DN15SCH10` | DN15 (NPS 1/2) Schedule 10 pipe, ASME B36.10, 21.3 x 2.11 | 1.00 |  |
 | `DN15SCH40` | DN15 (NPS 1/2) Schedule 40 pipe, ASME B36.10, 21.3 x 2.77, 1.27 kg/m | 1.27 |  |
 | `DN15SCH80` | DN15 (NPS 1/2) Schedule 80 pipe, ASME B36.10, 21.3 x 3.73, 1.62 kg/m | 1.62 |  |
+| `DN20SCH10` | DN20 (NPS 3/4) Schedule 10 pipe, ASME B36.10, 26.7 x 2.11 | 1.28 |  |
 | `DN20SCH40` | DN20 (NPS 3/4) Schedule 40 pipe, ASME B36.10, 26.7 x 2.87, 1.69 kg/m | 1.69 |  |
 | `DN20SCH80` | DN20 (NPS 3/4) Schedule 80 pipe, ASME B36.10, 26.7 x 3.91, 2.20 kg/m | 2.20 |  |
+| `DN25SCH10` | DN25 (NPS 1) Schedule 10 pipe, ASME B36.10, 33.4 x 2.77 | 2.09 |  |
 | `DN25SCH40` | DN25 (NPS 1) Schedule 40 pipe, ASME B36.10, 33.4 x 3.38, 2.50 kg/m | 2.50 |  |
 | `DN25SCH80` | DN25 (NPS 1) Schedule 80 pipe, ASME B36.10, 33.4 x 4.55, 3.24 kg/m | 3.24 |  |
+| `DN32SCH10` | DN32 (NPS 1-1/4) Schedule 10 pipe, ASME B36.10, 42.2 x 2.77 | 2.69 |  |
 | `DN32SCH40` | DN32 (NPS 1-1/4) Schedule 40 pipe, ASME B36.10, 42.2 x 3.56, 3.39 kg/m | 3.39 |  |
 | `DN32SCH80` | DN32 (NPS 1-1/4) Schedule 80 pipe, ASME B36.10, 42.2 x 4.85, 4.47 kg/m | 4.47 |  |
+| `DN40SCH10` | DN40 (NPS 1-1/2) Schedule 10 pipe, ASME B36.10, 48.3 x 2.77 | 3.11 |  |
 | `DN40SCH40` | DN40 (NPS 1-1/2) Schedule 40 pipe, ASME B36.10, 48.3 x 3.68, 4.05 kg/m | 4.05 |  |
 | `DN40SCH80` | DN40 (NPS 1-1/2) Schedule 80 pipe, ASME B36.10, 48.3 x 5.08, 5.41 kg/m | 5.41 |  |
+| `DN50SCH10` | DN50 (NPS 2) Schedule 10 pipe, ASME B36.10, 60.3 x 2.77 | 3.93 |  |
 | `DN50SCH40` | DN50 (NPS 2) Schedule 40 pipe, ASME B36.10, 60.3 x 3.91, 5.44 kg/m | 5.44 |  |
 | `DN50SCH80` | DN50 (NPS 2) Schedule 80 pipe, ASME B36.10, 60.3 x 5.54, 7.48 kg/m | 7.48 |  |
+| `DN65SCH10` | DN65 (NPS 2-1/2) Schedule 10 pipe, ASME B36.10, 73.0 x 3.05 | 5.26 |  |
 | `DN65SCH40` | DN65 (NPS 2-1/2) Schedule 40 pipe, ASME B36.10, 73.0 x 5.16, 8.63 kg/m | 8.63 |  |
 | `DN65SCH80` | DN65 (NPS 2-1/2) Schedule 80 pipe, ASME B36.10, 73.0 x 7.01, 11.41 kg/m | 11.41 |  |
+| `DN80SCH10` | DN80 (NPS 3) Schedule 10 pipe, ASME B36.10, 88.9 x 3.05 | 6.46 |  |
 | `DN80SCH40` | DN80 (NPS 3) Schedule 40 pipe, ASME B36.10, 88.9 x 5.49, 11.29 kg/m | 11.29 |  |
 | `DN80SCH80` | DN80 (NPS 3) Schedule 80 pipe, ASME B36.10, 88.9 x 7.62, 15.27 kg/m | 15.27 |  |
+| `DN90SCH10` | DN90 (NPS 3-1/2) Schedule 10 pipe, ASME B36.10, 101.6 x 3.05 | 7.41 |  |
 | `DN90SCH40` | DN90 (NPS 3-1/2) Schedule 40 pipe, ASME B36.10, 101.6 x 5.74, 13.57 kg/m | 13.57 |  |
 | `DN90SCH80` | DN90 (NPS 3-1/2) Schedule 80 pipe, ASME B36.10, 101.6 x 8.08, 18.63 kg/m | 18.64 |  |
+| `DN100SCH10` | DN100 (NPS 4) Schedule 10 pipe, ASME B36.10, 114.3 x 3.05 | 8.37 |  |
 | `DN100SCH40` | DN100 (NPS 4) Schedule 40 pipe, ASME B36.10, 114.3 x 6.02, 16.07 kg/m | 16.08 |  |
 | `DN100SCH80` | DN100 (NPS 4) Schedule 80 pipe, ASME B36.10, 114.3 x 8.56, 22.32 kg/m | 22.32 |  |
 | `DN100SCH120` | DN100 (NPS 4) Schedule 120 pipe, ASME B36.10, 114.3 x 11.13, 28.32 kg/m | 28.32 |  |
+| `DN125SCH10` | DN125 (NPS 5) Schedule 10 pipe, ASME B36.10, 141.3 x 3.40 | 11.56 |  |
 | `DN125SCH40` | DN125 (NPS 5) Schedule 40 pipe, ASME B36.10, 141.3 x 6.55, 21.77 kg/m | 21.77 |  |
 | `DN125SCH80` | DN125 (NPS 5) Schedule 80 pipe, ASME B36.10, 141.3 x 9.53, 30.97 kg/m | 30.97 |  |
 | `DN125SCH120` | DN125 (NPS 5) Schedule 120 pipe, ASME B36.10, 141.3 x 12.7, 40.28 kg/m | 40.28 |  |
+| `DN150SCH10` | DN150 (NPS 6) Schedule 10 pipe, ASME B36.10, 168.3 x 3.40 | 13.83 |  |
 | `DN150SCH40` | DN150 (NPS 6) Schedule 40 pipe, ASME B36.10, 168.3 x 7.11, 28.26 kg/m | 28.26 |  |
 | `DN150SCH80` | DN150 (NPS 6) Schedule 80 pipe, ASME B36.10, 168.3 x 10.97, 42.56 kg/m | 42.56 |  |
 | `DN150SCH120` | DN150 (NPS 6) Schedule 120 pipe, ASME B36.10, 168.3 x 14.27, 54.20 kg/m | 54.21 |  |
+| `DN200SCH10` | DN200 (NPS 8) Schedule 10 pipe, ASME B36.10, 219.1 x 3.76 | 19.97 |  |
 | `DN200SCH40` | DN200 (NPS 8) Schedule 40 pipe, ASME B36.10, 219.1 x 8.18, 42.55 kg/m | 42.55 |  |
 | `DN200SCH80` | DN200 (NPS 8) Schedule 80 pipe, ASME B36.10, 219.1 x 12.7, 64.64 kg/m | 64.64 |  |
 | `DN200SCH120` | DN200 (NPS 8) Schedule 120 pipe, ASME B36.10, 219.1 x 18.26, 90.44 kg/m | 90.44 |  |
+| `DN250SCH10` | DN250 (NPS 10) Schedule 10 pipe, ASME B36.10, 273.1 x 4.19 | 27.79 |  |
 | `DN250SCH40` | DN250 (NPS 10) Schedule 40 pipe, ASME B36.10, 273.1 x 9.27, 60.31 kg/m | 60.31 |  |
 | `DN250SCH80` | DN250 (NPS 10) Schedule 80 pipe, ASME B36.10, 273.1 x 15.09, 96.01 kg/m | 96.02 |  |
 | `DN250SCH120` | DN250 (NPS 10) Schedule 120 pipe, ASME B36.10, 273.1 x 21.44, 133.06 kg/m | 133.06 |  |
+| `DN300SCH10` | DN300 (NPS 12) Schedule 10 pipe, ASME B36.10, 323.9 x 4.57 | 35.99 |  |
 | `DN300SCH40` | DN300 (NPS 12) Schedule 40 pipe, ASME B36.10, 323.9 x 10.31, 79.73 kg/m | 79.73 |  |
 | `DN300SCH80` | DN300 (NPS 12) Schedule 80 pipe, ASME B36.10, 323.9 x 17.48, 132.08 kg/m | 132.09 |  |
 | `DN300SCH120` | DN300 (NPS 12) Schedule 120 pipe, ASME B36.10, 323.9 x 25.4, 186.97 kg/m | 186.98 |  |

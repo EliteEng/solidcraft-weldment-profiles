@@ -65,8 +65,10 @@ Things the layouts have done that the parser now handles, and a new edition may 
 ### `tools/transcribed/`
 
 Short tables entered by hand, one CSV per source, with a comment naming the table and how it was
-read: today the ASME B36.10 pipe chart. Enter by hand when a table is small or its layout too
-broken to parse; the checker then verifies each row against its published mass like any other.
+read: today InfraBuild's ASME B36.10 pipe chart and Atlas's Schedule 10 column. The file's name is
+its source id in SOURCES.md. Enter by hand when a table is small or its layout too
+broken to parse; the checker then verifies each row against its published mass like any other. A
+source with no masses leaves `kg_m` empty; SOURCES.md must then say what checks those rows instead.
 
 ### `tools/generate_profiles.py`
 
@@ -80,7 +82,8 @@ Regenerating everything from the same catalogues must reproduce the committed fi
 
 ```bash
 python3 tools/extract_catalogues.py hr.txt dct.txt rows.json
-python3 tools/generate_profiles.py rows.json --pipe tools/transcribed/infrabuild-pipe-charts-2022.csv
+python3 tools/generate_profiles.py rows.json --pipe tools/transcribed/infrabuild-pipe-charts-2022.csv \
+  --pipe tools/transcribed/atlas-pipe-dimensions-2012.csv
 git status --short profiles check   # nothing changed
 ```
 

@@ -8,6 +8,7 @@ Every profile's dimensions come from a source listed here, and every published f
 | `liberty-hrssp-9` | Liberty Steel (now InfraBuild), *Hot Rolled and Structural Steel Products*, 9th edition, October 2019. Tables 9, 11, 15, 19 and 22 (UB, UC, PFC, EA, UA: depth, widths, thicknesses, root and toe radii, mass, gross area) and Tables 3 to 5 (round, square and flat bar masses). Published on infrabuild.com. | Universal Beam, Universal Column, Parallel Flange Channel, Equal Angle, Unequal Angle, Round Bar, Square Bar, Flat Bar |
 | `atm-dcths-2013` | Australian Tube Mills (now Austube Mills), *Design Capacity Tables for Structural Steel Hollow Sections*, August 2013. Tables 3.1-1 to 3.1-6 (dimensions, mass and gross area for each grade) and Section 3.2.1.2 / Figure 3.2 (corner radii to AS/NZS 1163). Published by the Australian Steel Institute on steel.org.au. | Square, Rectangular and Circular Hollow Section |
 | `infrabuild-pipe-charts-2022` | InfraBuild, *Pipe and Fittings Data Charts*, October 2022: American Standard Steel Pipe ASME B36.10 (outside diameter, wall thickness and mass by schedule). Published on infrabuild.com. | Schedule Pipe |
+| `atlas-pipe-dimensions-2012` | Atlas Steels, *Nominal Dimensions of Pipe*, revised 24 January 2012: outside diameter and wall thickness by schedule, carbon steel to ASTM A106M and ASME B36.10M-2004, stainless to ASTM A312M and ASME B36.19M-2004. No masses. Published on atlassteels.com.au. | Schedule Pipe, Schedule 10 |
 
 ## How the sources are read
 
@@ -21,8 +22,14 @@ Every profile's dimensions come from a source listed here, and every published f
 - **Schedule pipe** (`tools/transcribed/infrabuild-pipe-charts-2022.csv`): DN15 to DN300 in
   Schedules 40 and 80, and DN100 to DN300 in Schedule 120 (ASME B36.10 has none smaller). Schedule 80
   is Extra Strong up to NPS 8 (the chart leaves those Schedule 80 cells to the Extra Strong column);
-  Schedule 120 at NPS 12 is the chart's XXS, 25.4 mm. The chart has no Schedule 10 up to NPS 12: in
-  ASME B36.10 it starts at NPS 14.
+  Schedule 120 at NPS 12 is the chart's XXS, 25.4 mm. InfraBuild's chart has no Schedule 10 up to
+  NPS 12.
+- **Schedule 10 pipe** (`tools/transcribed/atlas-pipe-dimensions-2012.csv`): DN15 to DN300 from
+  Atlas's Carbon Steel Sch 10 column. Atlas publishes no masses, so these 15 are **checked against
+  neither a mass nor an area**. What stands in for that check: Atlas's outside diameters and its
+  Sch 40, 80 and 120 walls agree with InfraBuild's chart at all 36 sizes the library holds, and its
+  Sch 10 walls equal its Sch 10S column (ASME B36.19) at every size from DN15 to DN300. Their
+  descriptions carry no mass for the same reason.
 - **Stock lengths** are a standard length from Liberty's Table 2: 12 m for UB, UC, PFC, 90 EA and
   up and 150 UA; 9 m for 50 to 75 EA; 6 m for merchant bar. Sizes listed only "by enquiry", hollow
   sections and pipe have no stock length set: set your supplier's.

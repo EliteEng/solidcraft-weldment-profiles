@@ -2,7 +2,8 @@
 """Write profile files and their published figures from extracted or transcribed rows.
 
     python3 tools/generate_profiles.py rows.json                    # rows from extract_catalogues.py
-    python3 tools/generate_profiles.py --pipe tools/transcribed/infrabuild-pipe-charts-2022.csv
+    python3 tools/generate_profiles.py --pipe tools/transcribed/infrabuild-pipe-charts-2022.csv \
+        --pipe tools/transcribed/atlas-pipe-dimensions-2012.csv
     python3 tools/generate_profiles.py rows.json --only "Equal Angle" --prune
 
 It writes one file per section in ``profiles/<category>/<name>.json`` and updates that section's
@@ -42,13 +43,13 @@ SKIP_MASS = {
 
 
 def pipe_rows(path: Path) -> list[dict]:
-    """Rows from a transcribed pipe table: one line per size and schedule."""
+    """Rows from a transcribed pipe table: one line per size and schedule. The file's name is its source id."""
     lines = [l for l in path.read_text().splitlines() if l.strip() and not l.startswith("#")]
     return [
         {
             "family": "PIPE", "category": "Schedule Pipe", "name": f"DN{r['dn']}SCH{r['schedule']}", "kind": "round_tube",
             "dims": {"diameter": r["od_mm"], "wall": r["wall_mm"]}, "mass": r["kg_m"],
-            "source": "infrabuild-pipe-charts-2022", "nps": r["nps"], "sch": r["schedule"],
+            "source": path.stem, "nps": r["nps"], "sch": r["schedule"],
         }
         for r in csv.DictReader(lines)
     ]
@@ -92,7 +93,7 @@ def describe(r: dict) -> str:
         return f"{d['diameter']} round bar, {m} kg/m"
     if f == "PIPE":
         dn = r["name"][2:].split("SCH")[0]
-        return f"DN{dn} (NPS {r['nps']}) Schedule {r['sch']} pipe, ASME B36.10, {d['diameter']} x {d['wall']}, {m} kg/m"
+        return f"DN{dn} (NPS {r['nps']}) Schedule {r['sch']} pipe, ASME B36.10, {d['diameter']} x {d['wall']}" + (f", {m} kg/m" if m else "")
     return r["name"]
 
 
@@ -116,13 +117,13 @@ def apply_rules(r: dict, notes: list[str]) -> None:
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("rows", nargs="?", help="rows JSON from extract_catalogues.py")
-    ap.add_argument("--pipe", help="a transcribed schedule pipe CSV")
+    ap.add_argument("--pipe", action="append", default=[], help="a transcribed schedule pipe CSV (repeatable)")
     ap.add_argument("--only", action="append", default=[], help="write only this category (repeatable)")
     ap.add_argument("--prune", action="store_true", help="delete files the rows no longer list, in the categories written")
     a = ap.parse_args(argv)
     rows = json.loads(Path(a.rows).read_text()) if a.rows else []
-    if a.pipe:
-        rows += pipe_rows(Path(a.pipe))
+    for p in a.pipe:
+        rows += pipe_rows(Path(p))
     if a.only:
         rows = [r for r in rows if r["category"] in a.only]
     if not rows:
