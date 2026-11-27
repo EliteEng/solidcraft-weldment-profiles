@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Write profile files and their published figures from extracted or transcribed rows.
+
+    python3 tools/generate_profiles.py rows.json                    # rows from extract_catalogues.py
+    python3 tools/generate_profiles.py --pipe tools/transcribed/infrabuild-pipe-charts-2022.csv
+    python3 tools/generate_profiles.py rows.json --only "Equal Angle" --prune
+
+It writes one file per section in ``profiles/<category>/<name>.json`` and updates that section's
+row in ``check/published.csv``, leaving every other file and row as it is. ``--only`` limits it to
+some categories; ``--prune`` also deletes files (and published rows) in the categories it wrote
+that the rows no longer list. Review the diff and run ``check/check_profiles.py`` afterwards.
+
+The reading rules (docs/maintaining.md, SOURCES.md) are applied here, so a regenerated file is the
+same as a reviewed one:
+- a UB's or UC's kg/m is a nominal designation, so its published mass is left empty (its gross area
+  is checked instead);
+- an angle whose toe radius is larger than its thickness gets a toe radius equal to the thickness
+  (the most SolidCraft takes) and its area check is dropped, with a line printed for SOURCES.md;
+- a published figure listed in ``SKIP_MASS`` is left empty, with its reason printed;
+- the stock length is the standard length from the hot rolled catalogue's Table 2 where one is
+  standard, else none.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PROFILES = ROOT / "profiles"
+PUBLISHED = ROOT / "check" / "published.csv"
+HEADER = ["name", "source", "mass_kg_m", "area_mm2"]
+
+# Published masses that are wrong in their source: the name and why (also in SOURCES.md).
+SKIP_MASS = {
+    "10SQ": "Liberty lists 0.790 kg/m; a 10 mm square is 100 mm^2, 0.785 kg/m at 7850 kg/m^3.",
+}
+
+
+def pipe_rows(path: Path) -> list[dict]:
+    rows = []
+    lines = [l for l in path.read_text().splitlines() if l.strip() and not l.startswith("#")]
+    for r in csv.DictReader(lines):
+        for sch in ("40", "80"):
+            rows.append({
+                "family": "PIPE", "category": "Schedule Pipe", "name": f"DN{r['dn']}SCH{sch}", "kind": "round_tube",
+                "dims": {"diameter": r["od_mm"], "wall": r[f"sch{sch}_wall_mm"]}, "mass": r[f"sch{sch}_kg_m"],
+                "source": "infrabuild-pipe-charts-2022", "nps": r["nps"], "sch": sch,
+            })
+    return rows
+
+
+def stock(r: dict) -> str | None:
+    """A standard length from Liberty's Table 2 (HRSSP 9th ed.), not one listed only by enquiry."""
+    f, n = r["family"], r["name"]
+    if f in ("UB", "UC", "PFC"):
+        return "12 m"
+    if f == "EA":
+        leg = int(n.split("x")[0])
+        return "12 m" if leg >= 90 else ("9 m" if leg >= 50 else None)
+    if f == "UA":
+        return "12 m" if n.startswith(("150x100", "150x90")) else None
+    if f in ("FL", "RB", "SQ"):
+        return "6 m"
+    return None
+
+
+def describe(r: dict) -> str:
+    f, d, m = r["family"], r["dims"], r["mass_text"]
+    grades = "/".join(sorted({g for g in r.get("grades", [r.get("grade")]) if g}))
+    if f in ("UB", "UC"):
+        series, mass = re.match(r"(\d+)" + f + r"(.*)", r["name"]).groups()
+        return f"{series} {f} {mass}, AS/NZS 3679.1"
+    if f == "PFC":
+        return f"{d['height']} x {d['width']} PFC, AS/NZS 3679.1, {m} kg/m"
+    if f in ("EA", "UA"):
+        a, b, nom = re.match(r"(\d+)x(\d+)x(\d+)", r["name"]).groups()
+        return f"{a} x {b} x {nom} {f} ({d['thickness']} mm actual), AS/NZS 3679.1, {m} kg/m"
+    if f in ("SHS", "RHS"):
+        return f"{d['height']} x {d['width']} x {d['wall']} {f}, AS/NZS 1163 {grades}, {m} kg/m"
+    if f == "CHS":
+        return f"{d['diameter']} x {d['wall']} CHS, AS/NZS 1163 {grades}, {m} kg/m"
+    if f == "FL":
+        return f"{d['width']} x {d['height']} flat bar, {m} kg/m"
+    if f == "SQ":
+        return f"{d['width']} square bar" + ("" if r["name"] in SKIP_MASS else f", {m} kg/m")
+    if f == "RB":
+        return f"{d['diameter']} round bar, {m} kg/m"
+    if f == "PIPE":
+        dn = r["name"][2:].split("SCH")[0]
+        return f"DN{dn} (NPS {r['nps']}) Schedule {r['sch']} pipe, ASME B36.10, {d['diameter']} x {d['wall']}, {m} kg/m"
+    return r["name"]
+
+
+def apply_rules(r: dict, notes: list[str]) -> None:
+    r["name"] = r["name"].replace(" ", "")
+    r["mass_text"] = r.get("mass", "")
+    if r["family"] in ("UB", "UC"):
+        r["mass"] = ""
+    if r["name"] in SKIP_MASS:
+        notes.append(f"`{r['name']}`: {SKIP_MASS[r['name']]} Its mass is not checked.")
+        r["mass"] = ""
+    if r["kind"] == "angle" and float(r["dims"]["toe_radius"]) > float(r["dims"]["thickness"]):
+        notes.append(
+            f"`{r['name']}`: a {r['dims']['toe_radius']} mm toe radius on a {r['dims']['thickness']} mm leg; "
+            f"SolidCraft takes at most the thickness, so it is {r['dims']['thickness']} mm and only the mass is checked."
+        )
+        r["dims"]["toe_radius"] = r["dims"]["thickness"]
+        r["area"] = ""
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("rows", nargs="?", help="rows JSON from extract_catalogues.py")
+    ap.add_argument("--pipe", help="a transcribed schedule pipe CSV")
+    ap.add_argument("--only", action="append", default=[], help="write only this category (repeatable)")
+    ap.add_argument("--prune", action="store_true", help="delete files the rows no longer list, in the categories written")
+    a = ap.parse_args(argv)
+    rows = json.loads(Path(a.rows).read_text()) if a.rows else []
+    if a.pipe:
+        rows += pipe_rows(Path(a.pipe))
+    if a.only:
+        rows = [r for r in rows if r["category"] in a.only]
+    if not rows:
+        print("no rows to write")
+        return 1
+
+    notes: list[str] = []
+    for r in rows:
+        apply_rules(r, notes)
+    names = [r["name"] for r in rows]
+    if len(names) != len(set(names)):
+        dup = sorted({n for n in names if names.count(n) > 1})
+        print(f"error: names written twice: {', '.join(dup)}")
+        return 1
+
+    published = {}
+    if PUBLISHED.exists():
+        with PUBLISHED.open(newline="") as f:
+            published = {row["name"]: row for row in csv.DictReader(f)}
+
+    written: dict[str, set[str]] = {}
+    for r in rows:
+        entry = {
+            "name": r["name"],
+            "category": [r["category"]],
+            "section": {"source": "built_in", "profile": {"kind": r["kind"], **{k: f"{v} mm" for k, v in r["dims"].items()}}},
+            "description": describe(r),
+        }
+        if s := stock(r):
+            entry["stock_length"] = s
+        folder = PROFILES / r["category"]
+        folder.mkdir(parents=True, exist_ok=True)
+        text = json.dumps({"format": "solidcraft-frame-profiles/1", "profiles": [entry]}, indent=2) + "\n"
+        (folder / f"{r['name']}.json").write_text(text)
+        published[r["name"]] = {"name": r["name"], "source": r["source"], "mass_kg_m": r.get("mass", ""), "area_mm2": r.get("area", "")}
+        written.setdefault(r["category"], set()).add(r["name"])
+
+    if a.prune:
+        for cat, keep in written.items():
+            for path in (PROFILES / cat).glob("*.json"):
+                if path.stem not in keep:
+                    print(f"removed {path.relative_to(ROOT)}")
+                    path.unlink()
+                    published.pop(path.stem, None)
+
+    with PUBLISHED.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=HEADER, lineterminator="\n")
+        w.writeheader()
+        for name in sorted(published, key=lambda n: (published[n]["source"], n)):
+            w.writerow({k: published[name].get(k, "") for k in HEADER})
+
+    for cat, keep in sorted(written.items()):
+        print(f"{cat}: {len(keep)} written")
+    for n in notes:
+        print(f"note for SOURCES.md: {n}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

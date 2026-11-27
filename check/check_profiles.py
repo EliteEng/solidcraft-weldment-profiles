@@ -354,6 +354,9 @@ def check_file(path: Path, pub: dict, seen: dict) -> tuple[list[tuple[str, Prope
         seen[name] = str(rel)
         if p.get("category") != folder:
             errors.append(f"{where}: `category` {p.get('category')} must match its folder {folder}")
+        desc = p.get("description", "")
+        if not desc or re.search(r"(^|,)\s*(kg/m|mm)\b", desc) or "  " in desc:
+            errors.append(f"{where}: the description {desc!r} is empty or has an empty figure")
         s = p.get("section", {})
         if s.get("source") != "built_in":
             errors.append(f"{where}: the section must be a built-in kind (`source`: \"built_in\")")

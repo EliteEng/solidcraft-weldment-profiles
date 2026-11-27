@@ -1,5 +1,8 @@
 # Adding sections
 
+The full guides are [docs/format.md](docs/format.md), [docs/maintaining.md](docs/maintaining.md) and
+[docs/checking.md](docs/checking.md). In short:
+
 1. **Pick the source.** Add it to [SOURCES.md](SOURCES.md) if it isn't there: title, edition or date,
    publisher, and a short id.
 2. **Write one file per section** in `profiles/<Category>/<Name>.json`, using SolidCraft's frame
@@ -41,12 +44,15 @@
    written as the source writes them (the mass's decimals set its tolerance; an area is taken to
    three significant figures). Leave a figure empty where the source has none, or where it is a
    nominal label rather than a mass (a UB's or UC's kg/m), and say why in SOURCES.md.
-4. **Run the checks** and fix any mismatch by re-reading the source, never by changing the mass:
+4. **Run the checks** and fix any mismatch by re-reading the source, never by changing a published
+   figure. Then refresh the README's section list:
 
    ```bash
-   python3 check/check_profiles.py --table
    python3 check/test_check_profiles.py
+   python3 check/check_profiles.py --table
+   python3 tools/readme_list.py
    ```
 
-A section kind the checker can't build yet (taper flange channels, taper flange beams) needs its
-outline added to `check/check_profiles.py` first, with a closed-form test.
+A section kind the checker can't build yet (taper flange channels) needs its outline added to
+`check/check_profiles.py` first, with a closed-form test. Taper flange beams have no SolidCraft kind
+and are left out.

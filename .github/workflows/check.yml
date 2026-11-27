@@ -19,3 +19,5 @@ jobs:
         run: python3 check/test_check_profiles.py
       - name: Check every profile
         run: python3 check/check_profiles.py --table
+      - name: Check the README's section list is current
+        run: python3 tools/readme_list.py --check
