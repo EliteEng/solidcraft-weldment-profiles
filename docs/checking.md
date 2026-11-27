@@ -97,3 +97,4 @@ building every profile.
 | Date | SolidCraft | Result |
 |---|---|---|
 | 27 Nov 2026 | `weldments-upstream` at 8253f99 | Read 496 of 496, none skipped. Every profile built a 1 m member as one solid, volume = area × 1000. SolidCraft against the checker: area, mass, Ixx and Iyy agree to 5e-14 (rounding). Published Ix: 368 sections compared, 366 within the published rounding; `75x75x5EA` +0.76 % and `75x50x6UA` +0.12 % (see SOURCES.md). |
+| 27 Nov 2026 | `weldments-upstream` at 8253f99 | After adding Schedule 120 pipe: read 502 of 502, none skipped; every profile built as one solid; SolidCraft against the checker agree to 5e-14. |

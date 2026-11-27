@@ -18,8 +18,11 @@ Every profile's dimensions come from a source listed here, and every published f
   area of 3820 mm² weighs 30.0 kg/m), so they are checked against their published gross area.
 - **Angle names** use the nominal thickness as sold (`100x100x10EA`); the profile uses the actual
   thickness the table gives (9.5 mm).
-- **Schedule pipe**: Schedule 80 is Extra Strong up to NPS 8 (the chart leaves those Schedule 80
-  cells to the Extra Strong column), DN15 to DN300 in Schedules 40 and 80.
+- **Schedule pipe** (`tools/transcribed/infrabuild-pipe-charts-2022.csv`): DN15 to DN300 in
+  Schedules 40 and 80, and DN100 to DN300 in Schedule 120 (ASME B36.10 has none smaller). Schedule 80
+  is Extra Strong up to NPS 8 (the chart leaves those Schedule 80 cells to the Extra Strong column);
+  Schedule 120 at NPS 12 is the chart's XXS, 25.4 mm. The chart has no Schedule 10 up to NPS 12: in
+  ASME B36.10 it starts at NPS 14.
 - **Stock lengths** are a standard length from Liberty's Table 2: 12 m for UB, UC, PFC, 90 EA and
   up and 150 UA; 9 m for 50 to 75 EA; 6 m for merchant bar. Sizes listed only "by enquiry", hollow
   sections and pipe have no stock length set: set your supplier's.

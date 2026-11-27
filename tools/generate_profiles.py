@@ -42,16 +42,16 @@ SKIP_MASS = {
 
 
 def pipe_rows(path: Path) -> list[dict]:
-    rows = []
+    """Rows from a transcribed pipe table: one line per size and schedule."""
     lines = [l for l in path.read_text().splitlines() if l.strip() and not l.startswith("#")]
-    for r in csv.DictReader(lines):
-        for sch in ("40", "80"):
-            rows.append({
-                "family": "PIPE", "category": "Schedule Pipe", "name": f"DN{r['dn']}SCH{sch}", "kind": "round_tube",
-                "dims": {"diameter": r["od_mm"], "wall": r[f"sch{sch}_wall_mm"]}, "mass": r[f"sch{sch}_kg_m"],
-                "source": "infrabuild-pipe-charts-2022", "nps": r["nps"], "sch": sch,
-            })
-    return rows
+    return [
+        {
+            "family": "PIPE", "category": "Schedule Pipe", "name": f"DN{r['dn']}SCH{r['schedule']}", "kind": "round_tube",
+            "dims": {"diameter": r["od_mm"], "wall": r["wall_mm"]}, "mass": r["kg_m"],
+            "source": "infrabuild-pipe-charts-2022", "nps": r["nps"], "sch": r["schedule"],
+        }
+        for r in csv.DictReader(lines)
+    ]
 
 
 def stock(r: dict) -> str | None:

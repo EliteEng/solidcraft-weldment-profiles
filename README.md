@@ -23,7 +23,7 @@ Open a category to see every section in it.
 
 <!-- library-list:start -->
 
-496 sections in 12 categories. Masses are worked out from each section's dimensions at 7850 kg/m³.
+502 sections in 12 categories. Masses are worked out from each section's dimensions at 7850 kg/m³.
 
 | Category | Sections | Smallest | Largest |
 |---|---:|---|---|
@@ -38,7 +38,7 @@ Open a category to see every section in it.
 | Flat Bar | 66 | `20x10FL` | `150x25FL` |
 | Square Bar | 6 | `10SQ` | `40SQ` |
 | Round Bar | 26 | `10RB` | `90RB` |
-| Schedule Pipe | 30 | `DN15SCH40` | `DN300SCH80` |
+| Schedule Pipe | 36 | `DN15SCH40` | `DN300SCH120` |
 
 <details><summary><b>Universal Beam</b> (28)</summary>
 
@@ -583,7 +583,7 @@ Open a category to see every section in it.
 
 </details>
 
-<details><summary><b>Schedule Pipe</b> (30)</summary>
+<details><summary><b>Schedule Pipe</b> (36)</summary>
 
 | Name | Description | kg/m | Stock length |
 |---|---|---:|---|
@@ -607,16 +607,22 @@ Open a category to see every section in it.
 | `DN90SCH80` | DN90 (NPS 3-1/2) Schedule 80 pipe, ASME B36.10, 101.6 x 8.08, 18.63 kg/m | 18.64 |  |
 | `DN100SCH40` | DN100 (NPS 4) Schedule 40 pipe, ASME B36.10, 114.3 x 6.02, 16.07 kg/m | 16.08 |  |
 | `DN100SCH80` | DN100 (NPS 4) Schedule 80 pipe, ASME B36.10, 114.3 x 8.56, 22.32 kg/m | 22.32 |  |
+| `DN100SCH120` | DN100 (NPS 4) Schedule 120 pipe, ASME B36.10, 114.3 x 11.13, 28.32 kg/m | 28.32 |  |
 | `DN125SCH40` | DN125 (NPS 5) Schedule 40 pipe, ASME B36.10, 141.3 x 6.55, 21.77 kg/m | 21.77 |  |
 | `DN125SCH80` | DN125 (NPS 5) Schedule 80 pipe, ASME B36.10, 141.3 x 9.53, 30.97 kg/m | 30.97 |  |
+| `DN125SCH120` | DN125 (NPS 5) Schedule 120 pipe, ASME B36.10, 141.3 x 12.7, 40.28 kg/m | 40.28 |  |
 | `DN150SCH40` | DN150 (NPS 6) Schedule 40 pipe, ASME B36.10, 168.3 x 7.11, 28.26 kg/m | 28.26 |  |
 | `DN150SCH80` | DN150 (NPS 6) Schedule 80 pipe, ASME B36.10, 168.3 x 10.97, 42.56 kg/m | 42.56 |  |
+| `DN150SCH120` | DN150 (NPS 6) Schedule 120 pipe, ASME B36.10, 168.3 x 14.27, 54.20 kg/m | 54.21 |  |
 | `DN200SCH40` | DN200 (NPS 8) Schedule 40 pipe, ASME B36.10, 219.1 x 8.18, 42.55 kg/m | 42.55 |  |
 | `DN200SCH80` | DN200 (NPS 8) Schedule 80 pipe, ASME B36.10, 219.1 x 12.7, 64.64 kg/m | 64.64 |  |
+| `DN200SCH120` | DN200 (NPS 8) Schedule 120 pipe, ASME B36.10, 219.1 x 18.26, 90.44 kg/m | 90.44 |  |
 | `DN250SCH40` | DN250 (NPS 10) Schedule 40 pipe, ASME B36.10, 273.1 x 9.27, 60.31 kg/m | 60.31 |  |
 | `DN250SCH80` | DN250 (NPS 10) Schedule 80 pipe, ASME B36.10, 273.1 x 15.09, 96.01 kg/m | 96.02 |  |
+| `DN250SCH120` | DN250 (NPS 10) Schedule 120 pipe, ASME B36.10, 273.1 x 21.44, 133.06 kg/m | 133.06 |  |
 | `DN300SCH40` | DN300 (NPS 12) Schedule 40 pipe, ASME B36.10, 323.9 x 10.31, 79.73 kg/m | 79.73 |  |
 | `DN300SCH80` | DN300 (NPS 12) Schedule 80 pipe, ASME B36.10, 323.9 x 17.48, 132.08 kg/m | 132.09 |  |
+| `DN300SCH120` | DN300 (NPS 12) Schedule 120 pipe, ASME B36.10, 323.9 x 25.4, 186.97 kg/m | 186.98 |  |
 
 </details>
 
@@ -647,7 +653,7 @@ python3 tools/readme_list.py --check     # this README's list matches the profil
 All three run on every push and pull request. [docs/checking.md](docs/checking.md) explains what
 each check proves and what it can't.
 
-**Confirmed in SolidCraft** (27 November 2026): SolidCraft read all 496 profiles from the folder,
+**Confirmed in SolidCraft** (27 November 2026): SolidCraft read all 502 profiles from the folder,
 built a member from every one, and its area, mass and second moments agree with the checker's to
 rounding. Against the mills' published second moments of area, 366 of 368 sections are within the
 published rounding; the two that aren't are explained in [SOURCES.md](SOURCES.md). The procedure and
