@@ -17,7 +17,8 @@
           "inner_radius": "2.5 mm"
         }
       },
-      "description": "50 x 20 x 2.5 RHS, AS/NZS 1163 C350L0/C450L0, 2.42 kg/m"
+      "description": "50 x 20 x 2.5 RHS, AS/NZS 1163 C350L0/C450L0, 2.42 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

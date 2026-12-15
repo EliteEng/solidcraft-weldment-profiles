@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "80NB-XHVY-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "88.9 mm",
+          "wall": "5.9 mm"
+        }
+      },
+      "description": "80NB Extra Heavy pipe, 88.9 x 5.9 CHS, AS/NZS 1163 C250L0, 12.1 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

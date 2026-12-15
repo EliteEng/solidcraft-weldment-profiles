@@ -17,7 +17,8 @@
           "inner_radius": "24 mm"
         }
       },
-      "description": "350 x 350 x 16.0 SHS, AS/NZS 1163 C450L0, 161 kg/m"
+      "description": "350 x 350 x 16.0 SHS, AS/NZS 1163 C450L0, 161 kg/m",
+      "stock_length": "12 m"
     }
   ]
 }

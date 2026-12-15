@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50NB-XLT-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "60.3 mm",
+          "wall": "2.3 mm"
+        }
+      },
+      "description": "50NB Extra Light pipe, 60.3 x 2.3 CHS, AS/NZS 1163 C350L0, 3.29 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

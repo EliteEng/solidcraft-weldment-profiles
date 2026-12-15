@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "25NB-LT-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "33.7 mm",
+          "wall": "2.6 mm"
+        }
+      },
+      "description": "25NB Light pipe, 33.7 x 2.6 CHS, AS/NZS 1163 C350L0, 1.99 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

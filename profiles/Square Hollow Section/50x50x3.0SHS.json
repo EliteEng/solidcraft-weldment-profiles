@@ -17,7 +17,8 @@
           "inner_radius": "3 mm"
         }
       },
-      "description": "50 x 50 x 3.0 SHS, AS/NZS 1163 C350L0, 4.25 kg/m"
+      "description": "50 x 50 x 3.0 SHS, AS/NZS 1163 C350L0, 4.25 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

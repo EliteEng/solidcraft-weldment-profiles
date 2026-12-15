@@ -19,7 +19,11 @@ same as a reviewed one:
   (the most SolidCraft takes) and its area check is dropped, with a line printed for SOURCES.md;
 - a published figure listed in ``SKIP_MASS`` is left empty, with its reason printed;
 - the stock length is the standard length from the hot rolled catalogue's Table 2 where one is
-  standard, else none.
+  standard; for a hollow section, the shortest length Austube's Product Availability Guide packs it
+  in (tools/transcribed/austube-pag-2014.csv); else none;
+- a hot rolled section or merchant bar is grade 300 (300PLUS, the catalogue's standard grade);
+- a CHS the guide lists as pipe takes its nominal size and AS 1074 wall class as its name
+  (``25NB-MED-PIPE``), its OD x t staying in the description.
 """
 
 from __future__ import annotations
@@ -35,6 +39,31 @@ ROOT = Path(__file__).resolve().parent.parent
 PROFILES = ROOT / "profiles"
 PUBLISHED = ROOT / "check" / "published.csv"
 HEADER = ["name", "source", "mass_kg_m", "area_mm2"]
+
+PAG = ROOT / "tools" / "transcribed" / "austube-pag-2014.csv"
+
+# AS 1074 wall classes as the guide abbreviates them: the name's word and the description's.
+PIPE_CLASS = {"XL": ("XLT", "Extra Light"), "L": ("LT", "Light"), "M": ("MED", "Medium"), "H": ("HVY", "Heavy"), "XH": ("XHVY", "Extra Heavy")}
+
+# The grade every hot rolled section and merchant bar is made in (HRSSP 9th ed., Grade Availability, Table 6).
+HOT_ROLLED = "AS/NZS 3679.1-300"
+
+
+def guide() -> dict[str, dict]:
+    """The guide's rows by the library name of their size (`25x25x2.0SHS`, `33.7x3.2CHS`)."""
+    lines = [l for l in PAG.read_text().splitlines() if l.strip() and not l.startswith("#")]
+    out = {}
+    for r in csv.DictReader(lines):
+        nums = r["size"].split("x")
+        if r["family"] == "CHS":
+            name = f"{float(nums[0]):.1f}x{float(nums[1]):.1f}CHS"
+        else:
+            name = f"{nums[0]}x{nums[1]}x{float(nums[2]):.1f}{r['family']}"
+        out[name] = r
+    return out
+
+
+GUIDE = guide()
 
 # Published masses that are wrong in their source: the name and why (also in SOURCES.md).
 SKIP_MASS = {
@@ -67,6 +96,8 @@ def stock(r: dict) -> str | None:
         return "12 m" if n.startswith(("150x100", "150x90")) else None
     if f in ("FL", "RB", "SQ"):
         return "6 m"
+    if f in ("SHS", "RHS", "CHS") and (g := GUIDE.get(r.get("size_name", n))):
+        return f"{min(float(x) for x in g['lengths_m'].split(';')):g} m"
     return None
 
 
@@ -75,22 +106,24 @@ def describe(r: dict) -> str:
     grades = "/".join(sorted({g for g in r.get("grades", [r.get("grade")]) if g}))
     if f in ("UB", "UC"):
         series, mass = re.match(r"(\d+)" + f + r"(.*)", r["name"]).groups()
-        return f"{series} {f} {mass}, AS/NZS 3679.1"
+        return f"{series} {f} {mass}, {HOT_ROLLED}"
     if f == "PFC":
-        return f"{d['height']} x {d['width']} PFC, AS/NZS 3679.1, {m} kg/m"
+        return f"{d['height']} x {d['width']} PFC, {HOT_ROLLED}, {m} kg/m"
     if f in ("EA", "UA"):
         a, b, nom = re.match(r"(\d+)x(\d+)x(\d+)", r["name"]).groups()
-        return f"{a} x {b} x {nom} {f} ({d['thickness']} mm actual), AS/NZS 3679.1, {m} kg/m"
+        return f"{a} x {b} x {nom} {f} ({d['thickness']} mm actual), {HOT_ROLLED}, {m} kg/m"
     if f in ("SHS", "RHS"):
         return f"{d['height']} x {d['width']} x {d['wall']} {f}, AS/NZS 1163 {grades}, {m} kg/m"
     if f == "CHS":
+        if pipe := r.get("pipe"):
+            return f"{pipe['dn']}NB {PIPE_CLASS[pipe['class']][1]} pipe, {d['diameter']} x {d['wall']} CHS, AS/NZS 1163 {grades}, {m} kg/m"
         return f"{d['diameter']} x {d['wall']} CHS, AS/NZS 1163 {grades}, {m} kg/m"
     if f == "FL":
-        return f"{d['width']} x {d['height']} flat bar, {m} kg/m"
+        return f"{d['width']} x {d['height']} flat bar, {HOT_ROLLED}, {m} kg/m"
     if f == "SQ":
-        return f"{d['width']} square bar" + ("" if r["name"] in SKIP_MASS else f", {m} kg/m")
+        return f"{d['width']} square bar, {HOT_ROLLED}" + ("" if r["name"] in SKIP_MASS else f", {m} kg/m")
     if f == "RB":
-        return f"{d['diameter']} round bar, {m} kg/m"
+        return f"{d['diameter']} round bar, {HOT_ROLLED}, {m} kg/m"
     if f == "PIPE":
         dn = r["name"][2:].split("SCH")[0]
         return f"DN{dn} (NPS {r['nps']}) Schedule {r['sch']} pipe, ASME B36.10, {d['diameter']} x {d['wall']}" + (f", {m} kg/m" if m else "")
@@ -100,6 +133,10 @@ def describe(r: dict) -> str:
 def apply_rules(r: dict, notes: list[str]) -> None:
     r["name"] = r["name"].replace(" ", "")
     r["mass_text"] = r.get("mass", "")
+    r["size_name"] = r["name"]
+    if r["family"] == "CHS" and (g := GUIDE.get(r["name"])) and g["dn"]:
+        r["pipe"] = g
+        r["name"] = f"{g['dn']}NB-{PIPE_CLASS[g['class']][0]}-PIPE"
     if r["family"] in ("UB", "UC"):
         r["mass"] = ""
     if r["name"] in SKIP_MASS:

@@ -8,6 +8,7 @@ Every profile's dimensions come from a source listed here, and every published f
 | `liberty-hrssp-9` | Liberty Steel (now InfraBuild), *Hot Rolled and Structural Steel Products*, 9th edition, October 2019. Tables 9, 11, 15, 19 and 22 (UB, UC, PFC, EA, UA: depth, widths, thicknesses, root and toe radii, mass, gross area) and Tables 3 to 5 (round, square and flat bar masses). Published on infrabuild.com. | Universal Beam, Universal Column, Parallel Flange Channel, Equal Angle, Unequal Angle, Round Bar, Square Bar, Flat Bar |
 | `atm-dcths-2013` | Australian Tube Mills (now Austube Mills), *Design Capacity Tables for Structural Steel Hollow Sections*, August 2013. Tables 3.1-1 to 3.1-6 (dimensions, mass and gross area for each grade) and Section 3.2.1.2 / Figure 3.2 (corner radii to AS/NZS 1163). Published by the Australian Steel Institute on steel.org.au. | Square, Rectangular and Circular Hollow Section |
 | `infrabuild-pipe-charts-2022` | InfraBuild, *Pipe and Fittings Data Charts*, October 2022: American Standard Steel Pipe ASME B36.10 (outside diameter, wall thickness and mass by schedule). Published on infrabuild.com. | Schedule Pipe |
+| `austube-pag-2014` | Austube Mills, *Product Availability Guide, Pipe and Tube Structural Products*, effective 7 July 2014: the CHS pipe tables (nominal size and AS 1074 class, Extra Light to Extra Heavy) and the SHS and RHS tables (the standard lengths each size is packed in), transcribed in `tools/transcribed/austube-pag-2014.csv` by `tools/extract_pag.py`. Published in the Anti-Dumping Commission's public record (industry.gov.au). | Pipe names, hollow section stock lengths |
 | `atlas-pipe-dimensions-2012` | Atlas Steels, *Nominal Dimensions of Pipe*, revised 24 January 2012: outside diameter and wall thickness by schedule, carbon steel to ASTM A106M and ASME B36.10M-2004, stainless to ASTM A312M and ASME B36.19M-2004. No masses. Published on atlassteels.com.au. | Schedule Pipe, Schedule 10 |
 
 ## How the sources are read
@@ -31,8 +32,18 @@ Every profile's dimensions come from a source listed here, and every published f
   Sch 10 walls equal its Sch 10S column (ASME B36.19) at every size from DN15 to DN300. Their
   descriptions carry no mass for the same reason.
 - **Stock lengths** are a standard length from Liberty's Table 2: 12 m for UB, UC, PFC, 90 EA and
-  up and 150 UA; 9 m for 50 to 75 EA; 6 m for merchant bar. Sizes listed only "by enquiry", hollow
-  sections and pipe have no stock length set: set your supplier's.
+  up and 150 UA; 9 m for 50 to 75 EA; 6 m for merchant bar. Hollow sections take the length
+  Austube's guide packs them in, the shorter where it lists two (66 SHS and RHS sizes come in 8 m
+  and 12 m: 8 m). Sizes listed only "by enquiry", the 39 hollow sections the guide doesn't list, and
+  schedule pipe have no stock length set: set your supplier's.
+- **Grades**: every hot rolled section and merchant bar reads `AS/NZS 3679.1-300`. The hot rolled
+  catalogue's Grade Availability page gives 300PLUS (made to exceed AS/NZS 3679.1 grade 300) as the
+  standard grade of its structural sections, its notes say 300PLUS replaced grade 250 as the base
+  grade, and Table 6 lists 300PLUS as the merchant bar rounds', squares' and flats' structural grade.
+- **Pipe names**: the 43 CHS sizes Austube's guide sells as pipe are named by nominal size and AS 1074
+  class (`25NB-MED-PIPE`). Each guide mass agrees with the library's published one within 1 %, so the
+  sizes are matched (213 of the guide's 215 sizes are in the library; 48.3 x 5.4 and 300 x 200 x 9.0
+  are not). The guide has no 20NB, so the 26.9 mm sizes keep their OD names.
 
 ## Departures from the sources
 

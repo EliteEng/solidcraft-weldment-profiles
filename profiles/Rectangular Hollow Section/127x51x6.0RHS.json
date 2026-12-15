@@ -17,7 +17,8 @@
           "inner_radius": "9 mm"
         }
       },
-      "description": "127 x 51 x 6.0 RHS, AS/NZS 1163 C450L0, 14.7 kg/m"
+      "description": "127 x 51 x 6.0 RHS, AS/NZS 1163 C450L0, 14.7 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

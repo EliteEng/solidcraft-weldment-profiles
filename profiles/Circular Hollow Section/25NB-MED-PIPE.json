@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "25NB-MED-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "33.7 mm",
+          "wall": "3.2 mm"
+        }
+      },
+      "description": "25NB Medium pipe, 33.7 x 3.2 CHS, AS/NZS 1163 C250L0, 2.41 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

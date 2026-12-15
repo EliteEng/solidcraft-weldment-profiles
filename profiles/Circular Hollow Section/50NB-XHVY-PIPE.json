@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "50NB-XHVY-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "60.3 mm",
+          "wall": "5.4 mm"
+        }
+      },
+      "description": "50NB Extra Heavy pipe, 60.3 x 5.4 CHS, AS/NZS 1163 C250L0, 7.31 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

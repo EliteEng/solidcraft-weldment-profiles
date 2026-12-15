@@ -17,7 +17,8 @@
           "inner_radius": "2 mm"
         }
       },
-      "description": "100 x 50 x 2.0 RHS, AS/NZS 1163 C450L0, 4.50 kg/m"
+      "description": "100 x 50 x 2.0 RHS, AS/NZS 1163 C450L0, 4.50 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

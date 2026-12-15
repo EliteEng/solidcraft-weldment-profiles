@@ -1,0 +1,21 @@
+{
+  "format": "solidcraft-frame-profiles/1",
+  "profiles": [
+    {
+      "name": "32NB-HVY-PIPE",
+      "category": [
+        "Circular Hollow Section"
+      ],
+      "section": {
+        "source": "built_in",
+        "profile": {
+          "kind": "round_tube",
+          "diameter": "42.4 mm",
+          "wall": "4.0 mm"
+        }
+      },
+      "description": "32NB Heavy pipe, 42.4 x 4.0 CHS, AS/NZS 1163 C250L0, 3.79 kg/m",
+      "stock_length": "6.5 m"
+    }
+  ]
+}

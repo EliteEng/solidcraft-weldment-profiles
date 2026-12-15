@@ -17,7 +17,8 @@
           "inner_radius": "1.6 mm"
         }
       },
-      "description": "75 x 50 x 1.6 RHS, AS/NZS 1163 C450L0, 3.01 kg/m"
+      "description": "75 x 50 x 1.6 RHS, AS/NZS 1163 C450L0, 3.01 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

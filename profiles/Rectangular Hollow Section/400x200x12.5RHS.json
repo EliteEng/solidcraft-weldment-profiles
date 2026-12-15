@@ -17,7 +17,8 @@
           "inner_radius": "18.75 mm"
         }
       },
-      "description": "400 x 200 x 12.5 RHS, AS/NZS 1163 C450L0, 109 kg/m"
+      "description": "400 x 200 x 12.5 RHS, AS/NZS 1163 C450L0, 109 kg/m",
+      "stock_length": "12 m"
     }
   ]
 }

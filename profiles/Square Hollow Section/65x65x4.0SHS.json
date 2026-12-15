@@ -17,7 +17,8 @@
           "inner_radius": "6 mm"
         }
       },
-      "description": "65 x 65 x 4.0 SHS, AS/NZS 1163 C450L0, 7.23 kg/m"
+      "description": "65 x 65 x 4.0 SHS, AS/NZS 1163 C450L0, 7.23 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }

@@ -82,6 +82,7 @@ flanges only) and are left out.
 | Equal / unequal angle | `<leg>x<leg>x<nominal t>EA`, `...UA` | `75x75x6EA`, `150x90x10UA` |
 | Square / rectangular hollow | `<d>x<b>x<t>SHS`, `...RHS`, t with one decimal | `100x100x5.0SHS`, `150x50x3.0RHS` |
 | Circular hollow | `<OD>x<t>CHS`, both with one decimal | `88.9x5.0CHS` |
+| Pipe (a CHS sold by nominal bore) | `<DN>NB-<class>-PIPE`, class `XLT`, `LT`, `MED`, `HVY` or `XHVY` (AS 1074 Extra Light to Extra Heavy) | `25NB-MED-PIPE` |
 | Flat / square / round bar | `<w>x<t>FL`, `<size>SQ`, `<d>RB` | `50x6FL`, `20SQ`, `20RB` |
 | Schedule pipe | `DN<size>SCH<schedule>` | `DN50SCH40` |
 
@@ -100,5 +101,12 @@ country's sizes would go one level up, in a folder per standard (for example
 
 Only a length the source lists as standard (for the hot rolled catalogue, Table 2's dots, not its
 "by enquiry" marks). Today: 12 m for UB, UC, PFC, 90 EA and larger, 150 x 100 and 150 x 90 UA;
-9 m for 50 to 75 EA; 6 m for flats, squares and rounds. Everything else is left out, for each user
-to set their supplier's.
+9 m for 50 to 75 EA; 6 m for flats, squares and rounds. Hollow sections take the length Austube's
+Product Availability Guide packs them in (6.5 m, 8 m or 12 m), the shorter where it lists two.
+Everything else is left out, for each user to set their supplier's.
+
+## Pipe names
+
+A CHS that Austube's Product Availability Guide sells as pipe, by nominal bore and AS 1074 wall
+class, is named that way (`25NB-MED-PIPE`), its description starting with the same in words and
+then its OD x t (`25NB Medium pipe, 33.7 x 3.2 CHS, ...`). Every other CHS keeps its OD x t name.

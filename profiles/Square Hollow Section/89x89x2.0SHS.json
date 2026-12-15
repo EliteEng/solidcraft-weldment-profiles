@@ -17,7 +17,8 @@
           "inner_radius": "2 mm"
         }
       },
-      "description": "89 x 89 x 2.0 SHS, AS/NZS 1163 C450L0, 5.38 kg/m"
+      "description": "89 x 89 x 2.0 SHS, AS/NZS 1163 C450L0, 5.38 kg/m",
+      "stock_length": "8 m"
     }
   ]
 }
