@@ -15,7 +15,14 @@
         }
       },
       "description": "10 square bar, AS/NZS 3679.1-300",
-      "stock_length": "6 m"
+      "stock_length": "6 m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

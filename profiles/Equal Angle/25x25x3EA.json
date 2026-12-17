@@ -17,7 +17,14 @@
           "toe_radius": "3.0 mm"
         }
       },
-      "description": "25 x 25 x 3 EA (3.0 mm actual), AS/NZS 3679.1-300, 1.12 kg/m"
+      "description": "25 x 25 x 3 EA (3.0 mm actual), AS/NZS 3679.1-300, 1.12 kg/m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

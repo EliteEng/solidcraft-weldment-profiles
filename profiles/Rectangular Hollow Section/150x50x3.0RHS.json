@@ -18,7 +18,14 @@
         }
       },
       "description": "150 x 50 x 3.0 RHS, AS/NZS 1163 C450L0, 8.96 kg/m",
-      "stock_length": "8 m"
+      "stock_length": "8 m",
+      "material": "AS/NZS 1163 C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

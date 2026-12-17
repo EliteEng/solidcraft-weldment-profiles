@@ -14,7 +14,14 @@
           "wall": "12.7 mm"
         }
       },
-      "description": "323.9 x 12.7 CHS, AS/NZS 1163 C350L0, 97.5 kg/m"
+      "description": "323.9 x 12.7 CHS, AS/NZS 1163 C350L0, 97.5 kg/m",
+      "material": "AS/NZS 1163 C350L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C350L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

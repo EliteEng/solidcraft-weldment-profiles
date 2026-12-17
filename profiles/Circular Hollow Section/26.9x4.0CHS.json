@@ -14,7 +14,14 @@
           "wall": "4.0 mm"
         }
       },
-      "description": "26.9 x 4.0 CHS, AS/NZS 1163 C250L0, 2.26 kg/m"
+      "description": "26.9 x 4.0 CHS, AS/NZS 1163 C250L0, 2.26 kg/m",
+      "material": "AS/NZS 1163 C250L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C250L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

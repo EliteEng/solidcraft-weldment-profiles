@@ -18,7 +18,14 @@
         }
       },
       "description": "75 x 75 x 6 EA (6.0 mm actual), AS/NZS 3679.1-300, 6.81 kg/m",
-      "stock_length": "9 m"
+      "stock_length": "9 m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

@@ -18,7 +18,14 @@
         }
       },
       "description": "125 x 125 x 9.0 SHS, AS/NZS 1163 C450L0, 30.6 kg/m",
-      "stock_length": "8 m"
+      "stock_length": "8 m",
+      "material": "AS/NZS 1163 C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

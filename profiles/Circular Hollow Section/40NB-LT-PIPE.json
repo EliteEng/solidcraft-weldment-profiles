@@ -15,7 +15,14 @@
         }
       },
       "description": "40NB Light pipe, 48.3 x 2.9 CHS, AS/NZS 1163 C350L0, 3.25 kg/m",
-      "stock_length": "6.5 m"
+      "stock_length": "6.5 m",
+      "material": "AS/NZS 1163 C350L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C350L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

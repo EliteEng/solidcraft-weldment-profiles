@@ -18,7 +18,14 @@
         }
       },
       "description": "300 x 300 x 16.0 SHS, AS/NZS 1163 C450L0, 136 kg/m",
-      "stock_length": "12 m"
+      "stock_length": "12 m",
+      "material": "AS/NZS 1163 C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

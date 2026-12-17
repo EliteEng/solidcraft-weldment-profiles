@@ -17,7 +17,14 @@
           "toe_radius": "3.0 mm"
         }
       },
-      "description": "40 x 40 x 5 EA (4.6 mm actual), AS/NZS 3679.1-300, 2.73 kg/m"
+      "description": "40 x 40 x 5 EA (4.6 mm actual), AS/NZS 3679.1-300, 2.73 kg/m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

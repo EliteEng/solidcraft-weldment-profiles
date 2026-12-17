@@ -34,6 +34,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILES = ROOT / "profiles"
+# Carbon steel, every grade here (g/cm3).
+STEEL_DENSITY = 7.85
 PUBLISHED = ROOT / "check" / "published.csv"
 DENSITY = 7850.0  # kg/m^3, structural steel
 
@@ -346,6 +348,29 @@ def check_file(path: Path, pub: dict, seen: dict) -> tuple[list[tuple[str, Prope
     if doc.get("format") != "solidcraft-frame-profiles/1":
         errors.append(f"{rel}: `format` must be \"solidcraft-frame-profiles/1\"")
     folder = list(path.parent.relative_to(PROFILES).parts)
+    if unknown := set(doc) - {"format", "profiles", "materials"}:
+        errors.append(f"{rel}: a library file takes no {', '.join(sorted(unknown))}")
+    materials = {}
+    for m in doc.get("materials", []):
+        name, density = m.get("name"), m.get("density_g_cm3")
+        if set(m) != {"name", "density_g_cm3"} or not isinstance(name, str) or not name.strip():
+            errors.append(f"{rel}: a material is a `name` and a `density_g_cm3`, nothing else")
+        elif name in materials:
+            errors.append(f"{rel}: material `{name}` is listed twice")
+        elif density != STEEL_DENSITY:
+            errors.append(f"{rel}: material `{name}` must have steel's density, {STEEL_DENSITY} g/cm3, not {density}")
+        else:
+            materials[name] = density
+    used = set()
+    for p in doc.get("profiles", []):
+        if (grade := p.get("material")) is not None:
+            used.add(grade)
+            if grade not in p.get("description", ""):
+                errors.append(f"{rel} `{p.get('name', '?')}`: its material `{grade}` must be the grade its description prints")
+            if grade not in materials:
+                errors.append(f"{rel} `{p.get('name', '?')}`: its material `{grade}` is not in the file's `materials`")
+    if extra := set(materials) - used:
+        errors.append(f"{rel}: no profile is made of {', '.join(sorted(extra))}")
     for p in doc.get("profiles", []):
         name = p.get("name", "?")
         where = f"{rel} `{name}`"

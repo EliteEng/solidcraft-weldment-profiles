@@ -17,7 +17,14 @@
           "toe_radius": "3.0 mm"
         }
       },
-      "description": "75 x 50 x 8 UA (7.8 mm actual), AS/NZS 3679.1-300, 7.23 kg/m"
+      "description": "75 x 50 x 8 UA (7.8 mm actual), AS/NZS 3679.1-300, 7.23 kg/m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

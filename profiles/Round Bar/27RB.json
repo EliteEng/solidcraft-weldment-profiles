@@ -14,7 +14,14 @@
         }
       },
       "description": "27 round bar, AS/NZS 3679.1-300, 4.49 kg/m",
-      "stock_length": "6 m"
+      "stock_length": "6 m",
+      "material": "AS/NZS 3679.1-300"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 3679.1-300",
+      "density_g_cm3": 7.85
     }
   ]
 }

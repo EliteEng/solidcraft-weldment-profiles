@@ -18,7 +18,14 @@
         }
       },
       "description": "25 x 25 x 2.5 SHS, AS/NZS 1163 C350L0/C450L0, 1.64 kg/m",
-      "stock_length": "6.5 m"
+      "stock_length": "6.5 m",
+      "material": "AS/NZS 1163 C350L0/C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C350L0/C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

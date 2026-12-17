@@ -17,7 +17,14 @@
           "inner_radius": "2 mm"
         }
       },
-      "description": "90 x 90 x 2.0 SHS, AS/NZS 1163 C450L0, 5.45 kg/m"
+      "description": "90 x 90 x 2.0 SHS, AS/NZS 1163 C450L0, 5.45 kg/m",
+      "material": "AS/NZS 1163 C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

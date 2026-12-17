@@ -15,7 +15,14 @@
         }
       },
       "description": "65NB Medium pipe, 76.1 x 3.6 CHS, AS/NZS 1163 C250L0, 6.44 kg/m",
-      "stock_length": "6.5 m"
+      "stock_length": "6.5 m",
+      "material": "AS/NZS 1163 C250L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C250L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

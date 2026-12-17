@@ -22,6 +22,8 @@ same as a reviewed one:
   standard; for a hollow section, the shortest length Austube's Product Availability Guide packs it
   in (tools/transcribed/austube-pag-2014.csv); else none;
 - a hot rolled section or merchant bar is grade 300 (300PLUS, the catalogue's standard grade);
+- each profile names its grade as its SolidCraft ``material`` (schedule pipe names none), and its
+  file carries that material with steel's density, 7.85 g/cm3, for a design that hasn't got it;
 - a CHS the guide lists as pipe takes its nominal size and AS 1074 wall class as its name
   (``25NB-MED-PIPE``), its OD x t staying in the description.
 """
@@ -99,6 +101,21 @@ def stock(r: dict) -> str | None:
     if f in ("SHS", "RHS", "CHS") and (g := GUIDE.get(r.get("size_name", n))):
         return f"{min(float(x) for x in g['lengths_m'].split(';')):g} m"
     return None
+
+
+# Carbon steel's density, for every grade here (g/cm3).
+STEEL_DENSITY = 7.85
+
+
+def grade(r: dict) -> str | None:
+    """The grade a profile is made in, as its description prints it: its SolidCraft material.
+    Schedule pipe has none (ASME B36.10 gives sizes, not a grade)."""
+    f = r["family"]
+    if f in ("SHS", "RHS", "CHS"):
+        return "AS/NZS 1163 " + "/".join(sorted({g for g in r.get("grades", [r.get("grade")]) if g}))
+    if f == "PIPE":
+        return None
+    return HOT_ROLLED
 
 
 def describe(r: dict) -> str:
@@ -191,9 +208,14 @@ def main(argv: list[str]) -> int:
         }
         if s := stock(r):
             entry["stock_length"] = s
+        if g := grade(r):
+            entry["material"] = g
+        doc = {"format": "solidcraft-frame-profiles/1", "profiles": [entry]}
+        if g:
+            doc["materials"] = [{"name": g, "density_g_cm3": STEEL_DENSITY}]
         folder = PROFILES / r["category"]
         folder.mkdir(parents=True, exist_ok=True)
-        text = json.dumps({"format": "solidcraft-frame-profiles/1", "profiles": [entry]}, indent=2) + "\n"
+        text = json.dumps(doc, indent=2) + "\n"
         (folder / f"{r['name']}.json").write_text(text)
         published[r["name"]] = {"name": r["name"], "source": r["source"], "mass_kg_m": r.get("mass", ""), "area_mm2": r.get("area", "")}
         written.setdefault(r["category"], set()).add(r["name"])

@@ -15,7 +15,14 @@
         }
       },
       "description": "80NB Heavy pipe, 88.9 x 5.0 CHS, AS/NZS 1163 C250L0, 10.3 kg/m",
-      "stock_length": "6.5 m"
+      "stock_length": "6.5 m",
+      "material": "AS/NZS 1163 C250L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C250L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

@@ -18,7 +18,14 @@
         }
       },
       "description": "200 x 100 x 5.0 RHS, AS/NZS 1163 C450L0, 22.1 kg/m",
-      "stock_length": "8 m"
+      "stock_length": "8 m",
+      "material": "AS/NZS 1163 C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

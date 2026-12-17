@@ -18,7 +18,14 @@
         }
       },
       "description": "40 x 40 x 1.6 SHS, AS/NZS 1163 C350L0/C450L0, 1.88 kg/m",
-      "stock_length": "8 m"
+      "stock_length": "8 m",
+      "material": "AS/NZS 1163 C350L0/C450L0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "AS/NZS 1163 C350L0/C450L0",
+      "density_g_cm3": 7.85
     }
   ]
 }

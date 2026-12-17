@@ -22,9 +22,13 @@ SolidCraft reads the whole `profiles` folder as a profile folder: each subfolder
           "toe_radius": "5.0 mm"
         }
       },
-      "description": "150 x 90 x 10 UA (9.5 mm actual), AS/NZS 3679.1, 17.3 kg/m",
-      "stock_length": "12 m"
+      "description": "150 x 90 x 10 UA (9.5 mm actual), AS/NZS 3679.1-300, 17.3 kg/m",
+      "stock_length": "12 m",
+      "material": "AS/NZS 3679.1-300"
     }
+  ],
+  "materials": [
+    {"name": "AS/NZS 3679.1-300", "density_g_cm3": 7.85}
   ]
 }
 ```
@@ -38,6 +42,8 @@ SolidCraft reads the whole `profiles` folder as a profile folder: each subfolder
 | `section.profile` | The kind and its dimensions, below. Every length as text with its unit, `"12 mm"`. |
 | `description` | Size, standard, grade where the source ties one to the section, and the published mass: what someone picking from a list wants to read. No empty figure. |
 | `stock_length` | A standard length the source lists (`"12 m"`), else left out. |
+| `material` | The grade, exactly as the description prints it (`"AS/NZS 1163 C350L0"`). A member made from the profile is made of it, and weighed with it. Left out where the source gives no grade (schedule pipe). |
+| `materials` | In the file, beside `profiles`: each material a profile names, with its density (`7.85` g/cm³, carbon steel). A design that hasn't got the material gets it when the profile is imported. |
 
 SolidCraft refuses a profile with a field it doesn't know (`deny_unknown_fields`), so nothing else
 goes in a file. Published figures for checking live in `check/published.csv`.
